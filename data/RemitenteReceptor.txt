@@ -1,0 +1,774 @@
+*Vertices 325
+   1 "Agustin Medina"                    0.8444    0.1274    0.5000
+   2 "Alonso Asturias"                        0.6772    0.0879    0.5000
+   3 "Alonso Castillo"                        0.7072    0.7614    0.5000
+   4 "Alonso Espinoza"                        0.2389    0.8623    0.5000
+   5 "Alonso Estudillo"                       0.6428    0.0538    0.5000
+   6 "Alonso Guajardo Fajardo"                0.3356    0.4068    0.5000
+   7 "Alonso Guajardo Mejia"             0.3441    0.3876    0.5000
+   8 "Alonso Nunez Cerda"           0.6262    0.9304    0.5000
+   9 "Alonso Rodriguez"                  0.6094    0.3740    0.5000
+  10 "Alonso Sanchez Cabezuelo"          0.5581    0.0975    0.5000
+  11 "Alonso Tello Guzman"               0.7616    0.1534    0.5000
+  12 "Alonso Urrieta"                         0.0925    0.3962    0.5000
+  13 "Alonso Velasco"                         0.8847    0.7680    0.5000
+  14 "Alvaro Armenta"                    0.4480    0.8428    0.5000
+  15 "Alvaro Lorenzana"                  0.1390    0.2810    0.5000
+  16 "Alvaro Martin Tamayo"         0.1149    0.4709    0.5000
+  17 "Andres Arias"                      0.1872    0.8605    0.5000
+  18 "Andres Asti"                       0.0971    0.7069    0.5000
+  19 "Andres Gutierrez"             0.8459    0.3235    0.5000
+  20 "Andres Jeronimo Sufia"        0.7175    0.5741    0.5000
+  21 "Andres Merino Guzman"         0.0765    0.4940    0.5000
+  22 "Andres Rodriguez Miranda"     0.4766    0.7632    0.5000
+  23 "Andres Saez Villanueva"       0.5950    0.9366    0.5000
+  24 "Andres Salceda"                    0.2874    0.3524    0.5000
+  25 "Antonio Aguilar"                        0.1400    0.2189    0.5000
+  26 "Antonio Bautista"                       0.6316    0.8307    0.5000
+  27 "Antonio Calderon"                  0.6944    0.8885    0.5000
+  28 "Antonio Espinoza Sarabia"               0.9369    0.4858    0.5000
+  29 "Antonio Garcia"                         0.5359    0.8855    0.5000
+  30 "Antonio Hernandez"                 0.5315    0.4497    0.5000
+  31 "Antonio Luque"                          0.3397    0.9297    0.5000
+  32 "Antonio Madueno"                   0.4986    0.5610    0.5000
+  33 "Antonio Maldonado Zapata el Viejo"      0.8994    0.4330    0.5000
+  34 "Antonio Marquez"                   0.2656    0.8408    0.5000
+  35 "Antonio Regil"                          0.7320    0.8747    0.5000
+  36 "Antonio Rodriguez"                 0.8447    0.5041    0.5000
+  37 "Antonio Sanchez"                   0.2855    0.1048    0.5000
+  38 "Antonio Santillana"                     0.5154    0.8897    0.5000
+  39 "Antonio Soto"                           0.3438    0.6168    0.5000
+  40 "Antonio Urrutia Vergara"                0.9366    0.5677    0.5000
+  41 "Baltazar Aguero"                        0.8264    0.1624    0.5000
+  42 "Baltazar Herrera"                       0.1425    0.4607    0.5000
+  43 "Baltazar Martinez"                 0.2637    0.0975    0.5000
+  44 "Baltazar Perez Andrada"            0.7515    0.3996    0.5000
+  45 "Baltazar Ruiz"                          0.2219    0.1434    0.5000
+  46 "Bartolome Bocardo"                 0.3897    0.7777    0.5000
+  47 "Bartolome Bravo"                   0.4484    0.9299    0.5000
+  48 "Bartolome Bustamante"              0.2139    0.8461    0.5000
+  49 "Bartolome Leon"               0.1149    0.2936    0.5000
+  50 "Bartolome Rodriguez Rendon"    0.8063    0.3576    0.5000
+  51 "Beltran Arizmendi"                 0.1076    0.7848    0.5000
+  52 "Benito Ramirez"                    0.1894    0.6139    0.5000
+  53 "Benito Torres"                          0.6875    0.9289    0.5000
+  54 "Bernabe Cerecedo"                  0.7182    0.7876    0.5000
+  55 "Bernabe Soto"                      0.6242    0.7252    0.5000
+  56 "Bernardino Amunarriz"              0.1981    0.2902    0.5000
+  57 "Bernardino Palenzuela Zurbaran"    0.5893    0.5605    0.5000
+  58 "Bernardino Paredes"                     0.8834    0.3991    0.5000
+  59 "Bernardo Balboa"                        0.1787    0.6414    0.5000
+  60 "Bernardo Real"                          0.3362    0.1163    0.5000
+  61 "Blas Pedroza"                           0.7755    0.1150    0.5000
+  62 "Cristobal Hernandez"          0.7047    0.4405    0.5000
+  63 "Cristobal Jimenez Porcel"     0.3159    0.3610    0.5000
+  64 "Cristobal Jimenez Valderrama"    0.6168    0.2782    0.5000
+  65 "Cristobal Medina"                  0.6091    0.8689    0.5000
+  66 "Cristobal Sanchez Serrano"    0.5138    0.6838    0.5000
+  67 "Cristobal Soto"                    0.4634    0.3335    0.5000
+  68 "Cristobal Teran"              0.3666    0.4125    0.5000
+  69 "Diego Beltran"                     0.2403    0.6110    0.5000
+  70 "Diego Bojorquez"                        0.6097    0.5619    0.5000
+  71 "Diego Castillo"                         0.1663    0.7931    0.5000
+  72 "Diego Cobos"                            0.7734    0.3730    0.5000
+  73 "Diego Correa"                           0.2409    0.0407    0.5000
+  74 "Diego Echagoyan"                   0.4283    0.6786    0.5000
+  75 "Diego Funez Bonilla"               0.8550    0.2700    0.5000
+  76 "Diego Gomez Salazar"               0.4869    0.1110    0.5000
+  77 "Diego Guzman"                      0.6553    0.1707    0.5000
+  78 "Diego Lesmes"                           0.8133    0.7945    0.5000
+  79 "Diego Mateos Galiano"                   0.4887    0.5264    0.5000
+  80 "Diego Rodriguez Urban"        0.4756    0.8499    0.5000
+  81 "Diego Sanchez Zamora"              0.2504    0.3531    0.5000
+  82 "Diego Santistevan"                      0.4568    0.3048    0.5000
+  83 "Diego Suares"                           0.5484    0.7801    0.5000
+  84 "Diego Veedor"                           0.3092    0.7264    0.5000
+  85 "Domingo Alonso"                         0.3441    0.0521    0.5000
+  86 "Domingo Catachola"                      0.2702    0.3365    0.5000
+  87 "Domingo Iriarte"                        0.8650    0.5503    0.5000
+  88 "Domingo Puerto"                         0.1478    0.7613    0.5000
+  89 "Domingo San Pedro"                      0.0812    0.5942    0.5000
+  90 "Enrique Rodriguez"                 0.6150    0.0754    0.5000
+  91 "Esteban Bernal"                         0.0688    0.4626    0.5000
+  92 "Esteban Martinez Ruda"             0.7857    0.8485    0.5000
+  93 "Felipe Fuentes"                         0.0840    0.2898    0.5000
+  94 "Felipe Martinez"                   0.7387    0.7600    0.5000
+  95 "Felipe Mora"                            0.5097    0.1457    0.5000
+  96 "Fernando Carrillo"                      0.7086    0.0317    0.5000
+  97 "Fernando Centeno"                       0.7151    0.7102    0.5000
+  98 "Fernando Cortes Herrero"           0.6191    0.1958    0.5000
+  99 "Fernando Coterillo"                     0.2267    0.7948    0.5000
+ 100 "Fernando Mesa"                          0.4876    0.6701    0.5000
+ 101 "Fernando Pulgarin"                 0.8390    0.2271    0.5000
+ 102 "Fernando Valdez Topete"                 0.6144    0.4492    0.5000
+ 103 "Francisco Armenta"                      0.4266    0.7497    0.5000
+ 104 "Francisco Carrasco"                     0.5148    0.9468    0.5000
+ 105 "Francisco Carvajal"                     0.3170    0.1490    0.5000
+ 106 "Francisco Diaz Montoya"            0.6230    0.0359    0.5000
+ 107 "Francisco Galvan"                  0.6828    0.6592    0.5000
+ 108 "Francisco Gascon"                  0.4231    0.9379    0.5000
+ 109 "Francisco Gutierrez"               0.4663    0.0828    0.5000
+ 110 "Francisco Jimenez"                 0.8925    0.5542    0.5000
+ 111 "Francisco Jurado"                       0.7000    0.3602    0.5000
+ 112 "Francisco Largache"                     0.7588    0.2806    0.5000
+ 113 "Francisco Leos"                         0.8984    0.5041    0.5000
+ 114 "Francisco Lopez Gavilan"      0.9078    0.3567    0.5000
+ 115 "Francisco Lopez Lobo"              0.4461    0.5116    0.5000
+ 116 "Francisco Lopez Paramo"       0.8806    0.7324    0.5000
+ 117 "Francisco Maldonado"                    0.6734    0.5166    0.5000
+ 118 "Francisco Martin Mar"              0.2128    0.2440    0.5000
+ 119 "Francisco Mata"                         0.5785    0.5810    0.5000
+ 120 "Francisco Medina Reinoso"               0.5416    0.1939    0.5000
+ 121 "Francisco Mejia"                   0.1828    0.4048    0.5000
+ 122 "Francisco Mezquita"                     0.8209    0.2599    0.5000
+ 123 "Francisco Otero"                        0.2729    0.8116    0.5000
+ 124 "Francisco Paez"                    0.9137    0.6505    0.5000
+ 125 "Francisco Pulgarin"                0.8472    0.1852    0.5000
+ 126 "Francisco Ramirez Arellano"        0.6137    0.1076    0.5000
+ 127 "Francisco Requena el Mozo"              0.4278    0.8596    0.5000
+ 128 "Francisco Requena el Viejo"             0.4054    0.8380    0.5000
+ 129 "Francisco Rodriguez Jordan"    0.4744    0.3655    0.5000
+ 130 "Francisco Rodriguez Tejada"        0.7957    0.8229    0.5000
+ 131 "Francisco Rosales"                      0.6116    0.7709    0.5000
+ 132 "Francisco Ruiz"                         0.9397    0.5243    0.5000
+ 133 "Francisco Santiago"                     0.1688    0.8364    0.5000
+ 134 "Francisco Santos Garcia"                0.0759    0.4434    0.5000
+ 135 "Francisco Santos Salas"                 0.6597    0.9395    0.5000
+ 136 "Francisco Solis"                   0.0495    0.3904    0.5000
+ 137 "Francisco Toro"                         0.2343    0.3959    0.5000
+ 138 "Francisco Torres"                       0.2034    0.5021    0.5000
+ 139 "Gabriel Barrera"                        0.7902    0.1298    0.5000
+ 140 "Gabriel Hernandez"                 0.1906    0.4381    0.5000
+ 141 "Gabriel Ibanez"               0.2847    0.2855    0.5000
+ 142 "Gabriel Pena"                      0.4590    0.9021    0.5000
+ 143 "Gabriel Perales"                        0.6874    0.6809    0.5000
+ 144 "Gabriel Rodriguez"                 0.9091    0.6033    0.5000
+ 145 "Gabriel Santillana"                     0.4904    0.7926    0.5000
+ 146 "Garcia Bueno Montes de Oca"        0.3500    0.7237    0.5000
+ 147 "Gaspar Agoitia"                         0.3866    0.8355    0.5000
+ 148 "Gaspar Calva"                           0.5007    0.9034    0.5000
+ 149 "Gaspar Garcia Gandara"                  0.6874    0.0800    0.5000
+ 150 "Gaspar Gonzalez Marante"           0.1782    0.5554    0.5000
+ 151 "Gaspar Gutierrez"                  0.2760    0.5862    0.5000
+ 152 "Gaspar Herrera Palomino"                0.1013    0.5359    0.5000
+ 153 "Gaspar Reyes Barbosa"                   0.6178    0.4684    0.5000
+ 154 "Gines Herrera Orta"                0.9488    0.4231    0.5000
+ 155 "Gonzalo Gutierrez Gil"             0.2831    0.1813    0.5000
+ 156 "Gonzalo Solorzano"                 0.3675    0.6427    0.5000
+ 157 "Gregorio Arias Aranguren"               0.4259    0.1283    0.5000
+ 158 "Heriberto Castaneda"               0.1034    0.1799    0.5000
+ 159 "Ines Galvez"                  0.3606    0.9054    0.5000
+ 160 "Jeronimo Aresti"                   0.4676    0.4989    0.5000
+ 161 "Jeronimo Calar Irolo"              0.5365    0.5132    0.5000
+ 162 "Jeronimo Hernandez"           0.6075    0.4294    0.5000
+ 163 "Jeronimo Matella"                  0.5709    0.1120    0.5000
+ 164 "Jorge Montoya"                          0.0722    0.6332    0.5000
+ 165 "Jorge Veneciano"                        0.1106    0.7295    0.5000
+ 166 "Jose Echagoyan el Viejo"      0.4312    0.6441    0.5000
+ 167 "Jose Farfan"                  0.6288    0.6020    0.5000
+ 168 "Jose Juarez"                  0.1987    0.1029    0.5000
+ 169 "Jose Sarnosa"                      0.5205    0.7738    0.5000
+ 170 "Juan Antonio"                           0.0442    0.4323    0.5000
+ 171 "Juan Arteaga"                           0.5416    0.2844    0.5000
+ 172 "Juan Aza"                               0.2034    0.3755    0.5000
+ 173 "Juan Balbiso"                           0.7050    0.7324    0.5000
+ 174 "Juan Bautista"                          0.8415    0.7315    0.5000
+ 175 "Juan Bautista Avila"               0.7512    0.0686    0.5000
+ 176 "Juan Bautista Balbi"                    0.9313    0.4145    0.5000
+ 177 "Juan Bautista Benques"                  0.8209    0.4025    0.5000
+ 178 "Juan Bautista Magreda"                  0.2084    0.6568    0.5000
+ 179 "Juan Bautista Porras"                   0.5930    0.0841    0.5000
+ 180 "Juan Begil"                             0.2194    0.4068    0.5000
+ 181 "Juan Calderon"                     0.2937    0.9005    0.5000
+ 182 "Juan Castillete"                        0.7306    0.1399    0.5000
+ 183 "Juan Castillo"                          0.1821    0.8182    0.5000
+ 184 "Juan Castillo Torres"                   0.5249    0.8552    0.5000
+ 185 "Juan Cerezo Salamanca"                  0.3902    0.2703    0.5000
+ 186 "Juan Contreras"                         0.2603    0.8962    0.5000
+ 187 "Juan Crespo Carrillo"                   0.2294    0.2016    0.5000
+ 188 "Juan Dominguez Sequeros"           0.5363    0.6322    0.5000
+ 189 "Juan Eguia"                        0.4412    0.3485    0.5000
+ 190 "Juan Elorza"                            0.4941    0.3669    0.5000
+ 191 "Juan Espinoza"                          0.8500    0.4010    0.5000
+ 192 "Juan Esteban Real"                      0.2185    0.6788    0.5000
+ 193 "Juan Fernandez Jubetero"           0.9401    0.6192    0.5000
+ 194 "Juan Fernandez Reguera"            0.4525    0.5513    0.5000
+ 195 "Juan Fernandez Salazar"            0.6288    0.8558    0.5000
+ 196 "Juan Figueroa"                          0.2905    0.7551    0.5000
+ 197 "Juan Fuente"                            0.4041    0.1245    0.5000
+ 198 "Juan Gonzalez Rivera"              0.8822    0.2921    0.5000
+ 199 "Juan Gonzalez Saborido"            0.1306    0.7420    0.5000
+ 200 "Juan Guevara"                           0.5212    0.7379    0.5000
+ 201 "Juan Iciar"                             0.4433    0.1802    0.5000
+ 202 "Juan Iriarte"                           0.3137    0.8986    0.5000
+ 203 "Juan Lapuente"                          0.2687    0.3917    0.5000
+ 204 "Juan Lopez Borricon"          0.9016    0.6640    0.5000
+ 205 "Juan Loredo"                            0.4306    0.3716    0.5000
+ 206 "Juan Luzon"                        0.8481    0.6389    0.5000
+ 207 "Juan Manzo"                             0.8603    0.7256    0.5000
+ 208 "Juan Martinez Plaza"               0.5073    0.0359    0.5000
+ 209 "Juan Masaya"                            0.8526    0.5869    0.5000
+ 210 "Juan Melendez"                     0.3066    0.3297    0.5000
+ 211 "Juan Moreno"                            0.4952    0.7181    0.5000
+ 212 "Juan Ortega"                            0.5943    0.3293    0.5000
+ 213 "Juan Pastrana"                          0.1566    0.6669    0.5000
+ 214 "Juan Pedro Yssa"                        0.1690    0.5797    0.5000
+ 215 "Juan Pena Arrieta"                 0.1878    0.1626    0.5000
+ 216 "Juan Perez Basurto"                0.3319    0.3278    0.5000
+ 217 "Juan Pretel Cobos"                      0.4562    0.2368    0.5000
+ 218 "Juan Puerto"                            0.1976    0.7426    0.5000
+ 219 "Juan Rincon"                       0.7234    0.3095    0.5000
+ 220 "Juan Rojas"                             0.5387    0.1009    0.5000
+ 221 "Juan Rueda Tejedo"                      0.0704    0.3220    0.5000
+ 222 "Juan Ruz"                               0.9563    0.5507    0.5000
+ 223 "Juan Sanchez Rivero"               0.6459    0.8788    0.5000
+ 224 "Juan Simon Garcia"                 0.5703    0.0386    0.5000
+ 225 "Juan Sotelo Betances"                   0.9613    0.4694    0.5000
+ 226 "Juan Teran"                        0.4269    0.4593    0.5000
+ 227 "Juan Unzueta"                           0.7763    0.2189    0.5000
+ 228 "Juan Valdez"                            0.7454    0.6002    0.5000
+ 229 "Juan Vargas Vega"                       0.4143    0.7131    0.5000
+ 230 "Juan Villacastin"                  0.7371    0.2175    0.5000
+ 231 "Juan Villavicencio"                     0.1634    0.1067    0.5000
+ 232 "Juan Zavala"                            0.4917    0.9491    0.5000
+ 233 "Julian Gascon"                0.4221    0.9005    0.5000
+ 234 "Lazaro Leal"                       0.2134    0.4607    0.5000
+ 235 "Lorenzo Aldana"                         0.2174    0.4834    0.5000
+ 236 "Lorenzo Alonso"                         0.3741    0.3834    0.5000
+ 237 "Lorenzo Espejares"                      0.4184    0.0503    0.5000
+ 238 "Lorenzo Hevia"                          0.5934    0.4921    0.5000
+ 239 "Lorenzo Pajares"                        0.3906    0.0474    0.5000
+ 240 "Luis Baeza"                             0.1259    0.6688    0.5000
+ 241 "Luis Hernandez Escudero"           0.8544    0.7799    0.5000
+ 242 "Luis Sanchez Vergara"              0.5109    0.0966    0.5000
+ 243 "Luis Santacruz"                         0.8077    0.4914    0.5000
+ 244 "Luis Torres"                            0.7881    0.2854    0.5000
+ 245 "Luis Valdez"                            0.5593    0.4014    0.5000
+ 246 "Manuel Alvarez"                    0.6729    0.2668    0.5000
+ 247 "Manuel Pinto Correa"                    0.3406    0.2285    0.5000
+ 248 "Manuel Rodriguez Chavez"      0.3606    0.1587    0.5000
+ 249 "Manuel Rodriguez Matamoros"        0.1897    0.7016    0.5000
+ 250 "Manuel Villanueva"                      0.3697    0.8510    0.5000
+ 251 "Marcial Arnesto"                        0.0924    0.6607    0.5000
+ 252 "Marcos Hernandez"                  0.2779    0.8890    0.5000
+ 253 "Martin Azpurua"               0.1696    0.5347    0.5000
+ 254 "Martin Azua"                       0.4498    0.6399    0.5000
+ 255 "Martin Cestona"                    0.2915    0.6202    0.5000
+ 256 "Martin Diaz Cumplido"         0.5571    0.8883    0.5000
+ 257 "Martin Enriquez"              0.8079    0.7508    0.5000
+ 258 "Martin Ezquerra"                   0.3249    0.5557    0.5000
+ 259 "Martin Gil"                        0.0408    0.5085    0.5000
+ 260 "Martin Perez Dudagoitia"      0.5363    0.2334    0.5000
+ 261 "Martin Ruiz Zavala"                0.4026    0.6510    0.5000
+ 262 "Martin Sanchez Vera"          0.4566    0.4193    0.5000
+ 263 "Martin Zarobe"                     0.2387    0.3779    0.5000
+ 264 "Mateo Alegria Antonana"       0.2297    0.5956    0.5000
+ 265 "Mateo Reyes"                            0.1718    0.6847    0.5000
+ 266 "Matias Arguelles"             0.3675    0.3531    0.5000
+ 267 "Matias Castillo"                   0.8097    0.1544    0.5000
+ 268 "Matias Herrera"                    0.5822    0.8991    0.5000
+ 269 "Matias Pardo"                      0.3926    0.7469    0.5000
+ 270 "Melchor Cuellar"                        0.7459    0.6910    0.5000
+ 271 "Melchor Mendoza"                        0.4474    0.4458    0.5000
+ 272 "Melchor Reyes"                          0.3065    0.2137    0.5000
+ 273 "Miguel Gonzalez Farias"       0.6644    0.7940    0.5000
+ 274 "Miguel Gutierrez Caballero"        0.1953    0.2474    0.5000
+ 275 "Miguel Oviedo"                          0.1471    0.6234    0.5000
+ 276 "Miguel Ruiz"                            0.4675    0.8759    0.5000
+ 277 "Miguel Serrano"                         0.7317    0.0858    0.5000
+ 278 "Pascual Rada"                           0.2194    0.5590    0.5000
+ 279 "Pedro Adriancen"                   0.3349    0.8319    0.5000
+ 280 "Pedro Arizmendi Gogorron"          0.4869    0.8712    0.5000
+ 281 "Pedro Balbi Valle"                      0.9471    0.3732    0.5000
+ 282 "Pedro Camacho Bravo"                    0.5240    0.4206    0.5000
+ 283 "Pedro Carmona Tamariz"             0.1524    0.4227    0.5000
+ 284 "Pedro Diez Campo"                  0.4504    0.6631    0.5000
+ 285 "Pedro Escobar"                          0.5092    0.6124    0.5000
+ 286 "Pedro Espinoza Monteros"                0.6103    0.8071    0.5000
+ 287 "Pedro Esquivel Albornoz"                0.4034    0.6262    0.5000
+ 288 "Pedro Gomez Amaya"                 0.5753    0.9448    0.5000
+ 289 "Pedro Gonzalez"                    0.8133    0.8179    0.5000
+ 290 "Pedro Lamadriz"                         0.3258    0.4845    0.5000
+ 291 "Pedro Lopez Borricon"         0.1074    0.2463    0.5000
+ 292 "Pedro Mero"                             0.1869    0.4713    0.5000
+ 293 "Pedro Nieto"                            0.2138    0.4309    0.5000
+ 294 "Pedro Olano"                            0.5803    0.2093    0.5000
+ 295 "Pedro Ontiveros"                        0.5439    0.0317    0.5000
+ 296 "Pedro Pedroza"                          0.4722    0.9476    0.5000
+ 297 "Pedro Reguera"                          0.5694    0.6216    0.5000
+ 298 "Pedro Rueda"                            0.2612    0.1910    0.5000
+ 299 "Pedro Salazar"                          0.3169    0.6052    0.5000
+ 300 "Pedro Salgado"                          0.7160    0.1103    0.5000
+ 301 "Pedro Sebastian el Viejo"          0.2072    0.3239    0.5000
+ 302 "Pedro Tirado"                           0.9322    0.6430    0.5000
+ 303 "Pedro Vallejo"                          0.1988    0.5811    0.5000
+ 304 "Pedro Vallejo Salinas"                  0.2131    0.6096    0.5000
+ 305 "Pedro Velasco"                          0.9022    0.7208    0.5000
+ 306 "Rafael Gonzalez"                   0.1245    0.8166    0.5000
+ 307 "Rodrigo Alonso"                         0.8193    0.1876    0.5000
+ 308 "Rodrigo Aza"                            0.3122    0.5715    0.5000
+ 309 "Rodrigo Fernandez Juraldo"         0.4476    0.6087    0.5000
+ 310 "Rodrigo Ruiz"                           0.4659    0.1337    0.5000
+ 311 "Santiago Iriarte"                       0.3521    0.8662    0.5000
+ 312 "Santiago Sombrerero"                    0.9212    0.2982    0.5000
+ 313 "Santos Perez Basterolaza"          0.1191    0.5985    0.5000
+ 314 "Sebastian Castro"                  0.7008    0.1544    0.5000
+ 315 "Sebastian Enriquez"           0.2353    0.1197    0.5000
+ 316 "Sebastian Garcia Carranco"         0.8712    0.2155    0.5000
+ 317 "Sebastian Gomez Cordero"      0.9625    0.5176    0.5000
+ 318 "Sebastian Oyarzabal"               0.3895    0.6634    0.5000
+ 319 "Simon Enriquez Baez"          0.5710    0.6599    0.5000
+ 320 "Simon Estebenes"                   0.5396    0.9200    0.5000
+ 321 "Simon Garcia Becerril"             0.4434    0.4010    0.5000
+ 322 "Simon Luis"                        0.6025    0.8952    0.5000
+ 323 "Simon Rodriguez"              0.4509    0.4718    0.5000
+ 324 "Simon Villavicencio"               0.1618    0.1734    0.5000
+ 325 "Toribio Fernandez Celis"           0.5947    0.7026    0.5000
+*Arcs
+ 143  319 1
+  32  290 1
+  97  319 1
+ 100  319 1
+ 210  290 1
+ 200  145 1
+ 126    5 1
+  46  146 1
+  83  145 1
+ 284  229 1
+ 316  316 1
+  97  257 1
+  38  145 1
+ 226  226 1
+ 211  211 1
+ 271  323 1
+  82  321 1
+  38   38 1
+ 238  161 1
+ 134  134 1
+ 269  229 1
+  19   19 1
+ 311  311 1
+  65  145 1
+ 250  103 1
+ 298  141 1
+ 165   18 1
+ 268   23 1
+ 118  274 1
+ 176  281 1
+ 177  177 1
+ 105  105 1
+ 283  283 1
+ 106   90 1
+  86   86 1
+ 162  212 1
+ 188   57 1
+ 226  285 1
+  94  289 1
+ 172  290 1
+ 158  291 1
+ 233   14 1
+  33  113 1
+ 316   75 1
+ 100  146 1
+ 288  104 1
+ 230  230 1
+  46  145 1
+ 115  290 1
+  55  297 1
+  70   57 1
+ 166  115 1
+ 282  115 1
+ 189  189 1
+ 167  117 1
+ 269   39 1
+ 181  279 1
+  26  145 1
+  93  291 1
+ 150  290 1
+ 242   95 1
+ 268  145 1
+ 315   73 1
+ 305  116 1
+ 226  236 1
+  63  290 1
+ 303   52 1
+ 172   15 1
+ 234  234 1
+ 287   84 1
+  79  167 1
+  11   61 1
+ 252  186 1
+ 140  290 1
+  99  279 1
+ 284  319 1
+ 190  260 1
+ 168  168 1
+ 139  139 1
+ 141  141 1
+ 196   84 1
+ 320  145 1
+ 276  103 1
+ 227  267 1
+ 307  307 1
+  28  225 1
+ 277  175 1
+ 226  271 2
+ 160   57 2
+ 278  192 2
+ 286  145 2
+ 280  232 2
+ 311  202 2
+ 100  145 2
+  60   85 2
+ 265  178 2
+ 189  161 2
+ 301  301 2
+  16   16 2
+ 121  290 2
+   4    4 2
+  48   48 2
+  25   25 2
+ 125  101 2
+ 237  197 2
+  99   71 2
+ 284  325 2
+ 191   58 2
+ 203  290 2
+ 272  272 2
+  55  270 2
+ 216  216 2
+ 147  146 2
+ 309  146 2
+ 160  290 2
+  54  130 2
+  66   14 2
+ 284   22 2
+ 276  104 2
+ 150  214 2
+  46   46 2
+  65   53 2
+  37  155 2
+  14  296 2
+ 223   27 2
+  10  224 2
+ 254  145 2
+  72   72 2
+ 199  199 2
+  28  154 2
+ 244  244 2
+ 254  325 2
+ 166   39 2
+ 242  208 2
+  34   34 2
+ 134  136 2
+ 284  103 2
+ 277  277 2
+ 152  152 2
+  52  146 2
+   9   32 2
+ 119  319 2
+ 306  199 2
+ 147  145 2
+ 195   35 2
+ 309  290 2
+  20  270 2
+ 219  219 2
+  77   77 2
+ 225  225 2
+ 131  286 2
+ 119   57 3
+ 322  135 3
+ 215  215 3
+ 107  319 3
+ 142  142 3
+ 114  312 3
+ 271  161 3
+  69  290 3
+ 153  161 3
+ 195  145 3
+ 251  251 3
+ 213  178 3
+ 264  290 3
+ 165   51 3
+ 126    2 3
+ 109  109 3
+ 222   40 3
+ 309  161 3
+ 292  290 3
+ 167  228 3
+  45   45 3
+ 207  241 3
+ 190  171 3
+ 194  290 3
+ 123  146 3
+ 129  161 3
+ 166  146 3
+ 254  290 3
+   3  325 3
+ 126  120 3
+ 127  128 3
+  14   14 3
+ 188  161 3
+ 248  248 3
+ 242   76 3
+ 121   49 3
+  29  145 3
+ 128   22 3
+ 301   56 3
+  47   14 3
+ 170   91 3
+  86  274 3
+ 287  178 4
+ 127  145 4
+ 223  223 4
+ 144  193 4
+ 190  212 4
+  31   31 4
+  94  325 4
+ 100  161 4
+  66  319 4
+ 243  117 4
+   8    8 4
+ 278  290 4
+ 309  309 4
+ 211  146 4
+ 279  145 4
+ 148  145 4
+ 179  179 4
+ 207  207 4
+ 137  290 4
+ 264  192 4
+ 243  243 4
+  24  290 4
+  89   89 4
+ 314  314 4
+ 183   17 4
+ 321  290 4
+ 311  103 4
+ 243   33 4
+  14  145 5
+  20  209 5
+ 235  290 5
+ 249  178 5
+ 128  146 5
+ 150  178 5
+ 196  103 5
+ 218  240 5
+ 164  164 5
+  33   58 5
+  66  145 5
+ 211  325 5
+ 268  268 5
+  55  325 5
+  66  161 5
+ 223  145 5
+  55   22 5
+ 151  290 5
+ 266  266 5
+ 313  240 5
+  29   29 5
+  64   64 5
+ 103   32 5
+ 285  145 5
+ 245  161 6
+  69  192 6
+ 129  120 6
+ 110  110 6
+ 119  161 6
+ 174  270 6
+ 305  204 6
+  87  209 6
+ 166  319 6
+ 190  190 6
+ 156  299 6
+ 309  325 6
+ 201  310 6
+  86  290 6
+ 314  182 6
+ 276  276 6
+  36   36 6
+ 184  145 6
+  52   59 6
+ 305   13 6
+ 279  146 6
+ 118   86 6
+ 252  279 6
+ 173  325 7
+  20  161 7
+ 162   32 7
+ 133  183 7
+ 142   22 7
+ 137  137 7
+ 255  290 7
+ 159  128 7
+ 226   68 7
+ 285  161 7
+  94  270 7
+ 294  260 7
+  20   20 7
+  78   94 7
+ 194  194 7
+ 112  112 7
+  35   92 7
+ 314    2 7
+ 226  205 7
+  65   65 7
+ 253  313 7
+ 271  290 8
+ 211  319 8
+ 103   14 8
+  98   98 8
+ 285   57 8
+ 275   52 8
+ 190  161 8
+ 279  279 8
+ 117  161 8
+ 156  255 8
+ 211  285 8
+  26   26 8
+ 247  247 8
+ 131  131 8
+  44   44 8
+  52  290 8
+ 318  145 8
+ 206  209 8
+  66   66 9
+  68  290 9
+ 121  121 9
+ 199   51 9
+ 153  153 9
+ 108   14 9
+ 157  201 9
+ 301  180 9
+  41    1 9
+  39  290 9
+ 263  290 9
+ 149   96 9
+ 300  300 9
+  80  145 10
+ 262  161 10
+  54  325 10
+  35   35 10
+ 236  290 10
+ 129  290 10
+ 132  317 10
+ 306  306 10
+ 149  149 10
+   9  246 10
+ 289  289 11
+ 298   43 11
+ 262   67 11
+ 166   22 11
+ 239  197 11
+ 287  287 12
+  47   47 12
+  30  161 12
+ 218  146 12
+ 262  290 12
+ 293  290 12
+ 258  290 13
+ 167  319 13
+ 201  201 13
+ 308  290 13
+  81  290 13
+ 266  290 13
+ 169  145 13
+ 162  111 14
+ 180  290 14
+ 287  161 14
+  62   62 14
+  79   79 14
+ 148  148 14
+ 194  297 14
+ 118  187 14
+  33   33 14
+ 302  124 15
+ 287  319 16
+ 276  145 16
+ 115  115 17
+ 167  325 17
+ 183  183 17
+  14   22 17
+ 261   22 18
+ 262  262 18
+ 198  198 18
+ 189  201 19
+ 119  285 19
+  26  273 21
+ 295  220 21
+ 138  290 22
+ 234  290 22
+ 284  145 22
+  12  221 23
+  66   32 23
+ 141  155 24
+ 167  167 24
+  81   86 24
+  94   94 25
+  32   32 26
+ 196  192 26
+   6    6 26
+   7  290 28
+ 166  290 29
+  99  192 29
+ 216  290 30
+  80   80 30
+ 211   22 30
+ 103  103 30
+ 287  103 30
+  52  304 30
+ 103   22 31
+  21  259 33
+ 119  119 35
+ 119   32 38
+ 321  161 39
+ 324  231 40
+ 146  146 45
+ 322  145 45
+ 189  217 46
+ 253  290 48
+ 128  128 49
+   9    9 49
+ 102  102 50
+ 261  145 52
+ 115  161 52
+  50   50 52
+ 117  117 54
+ 321  321 58
+  42   42 60
+ 308  308 61
+ 301  290 62
+ 166   74 65
+ 285  285 66
+ 299  290 66
+ 293  293 69
+ 314  246 71
+ 190  290 73
+   6  290 73
+  79  290 75
+ 188   32 79
+ 318  290 87
+ 103  145 88
+ 189  290 100
+ 218   88 100
+ 188  145 107
+ 280  145 110
+  39   39 121
+ 285   32 124
+ 284  290 135
+ 128  145 153
+ 156  145 157
+ 269  145 160
+ 256  256 161
+ 256  145 173
+ 141  290 183
+ 166   32 189
+ 226  290 217
+ 166  145 238
+ 102  161 256
+ 236  236 258
+ 156  290 299
+ 280   22 436
+ 261  290 560
+ 117  319 853
+ 163  120 948

@@ -1,0 +1,326 @@
+id,label,x,y,group
+1,Agustin Medina,0.8444,0.1274,Otros actores
+2,Alonso Asturias,0.6772,0.0879,Otros actores
+3,Alonso Castillo,0.7072,0.7614,Otros actores
+4,Alonso Espinoza,0.2389,0.8623,Otros actores
+5,Alonso Estudillo,0.6428,0.0538,Otros actores
+6,Alonso Guajardo Fajardo,0.3356,0.4068,Otros actores
+7,Alonso Guajardo Mejia,0.3441,0.3876,Otros actores
+8,Alonso Nunez Cerda,0.6262,0.9304,Otros actores
+9,Alonso Rodriguez,0.6094,0.374,Otros actores
+10,Alonso Sanchez Cabezuelo,0.5581,0.0975,Otros actores
+11,Alonso Tello Guzman,0.7616,0.1534,Otros actores
+12,Alonso Urrieta,0.0925,0.3962,Otros actores
+13,Alonso Velasco,0.8847,0.768,Otros actores
+14,Alvaro Armenta,0.448,0.8428,Grupo 1: Santillana
+15,Alvaro Lorenzana,0.139,0.281,Otros actores
+16,Alvaro Martin Tamayo,0.1149,0.4709,Otros actores
+17,Andres Arias,0.1872,0.8605,Otros actores
+18,Andres Asti,0.0971,0.7069,Otros actores
+19,Andres Gutierrez,0.8459,0.3235,Otros actores
+20,Andres Jeronimo Sufia,0.7175,0.5741,Otros actores
+21,Andres Merino Guzman,0.0765,0.494,Otros actores
+22,Andres Rodriguez Miranda,0.4766,0.7632,Grupo 1: Santillana
+23,Andres Saez Villanueva,0.595,0.9366,Otros actores
+24,Andres Salceda,0.2874,0.3524,Otros actores
+25,Antonio Aguilar,0.14,0.2189,Otros actores
+26,Antonio Bautista,0.6316,0.8307,Otros actores
+27,Antonio Calderon,0.6944,0.8885,Otros actores
+28,Antonio Espinoza Sarabia,0.9369,0.4858,Otros actores
+29,Antonio Garcia,0.5359,0.8855,Otros actores
+30,Antonio Hernandez,0.5315,0.4497,Otros actores
+31,Antonio Luque,0.3397,0.9297,Otros actores
+32,Antonio Madueno,0.4986,0.561,Grupo 2: Lamadriz-Calar
+33,Antonio Maldonado Zapata el Viejo,0.8994,0.433,Otros actores
+34,Antonio Marquez,0.2656,0.8408,Otros actores
+35,Antonio Regil,0.732,0.8747,Otros actores
+36,Antonio Rodriguez,0.8447,0.5041,Otros actores
+37,Antonio Sanchez,0.2855,0.1048,Otros actores
+38,Antonio Santillana,0.5154,0.8897,Otros actores
+39,Antonio Soto,0.3438,0.6168,Otros actores
+40,Antonio Urrutia Vergara,0.9366,0.5677,Otros actores
+41,Baltazar Aguero,0.8264,0.1624,Otros actores
+42,Baltazar Herrera,0.1425,0.4607,Otros actores
+43,Baltazar Martinez,0.2637,0.0975,Otros actores
+44,Baltazar Perez Andrada,0.7515,0.3996,Otros actores
+45,Baltazar Ruiz,0.2219,0.1434,Otros actores
+46,Bartolome Bocardo,0.3897,0.7777,Otros actores
+47,Bartolome Bravo,0.4484,0.9299,Otros actores
+48,Bartolome Bustamante,0.2139,0.8461,Otros actores
+49,Bartolome Leon,0.1149,0.2936,Otros actores
+50,Bartolome Rodriguez Rendon,0.8063,0.3576,Otros actores
+51,Beltran Arizmendi,0.1076,0.7848,Otros actores
+52,Benito Ramirez,0.1894,0.6139,Otros actores
+53,Benito Torres,0.6875,0.9289,Otros actores
+54,Bernabe Cerecedo,0.7182,0.7876,Otros actores
+55,Bernabe Soto,0.6242,0.7252,Otros actores
+56,Bernardino Amunarriz,0.1981,0.2902,Otros actores
+57,Bernardino Palenzuela Zurbaran,0.5893,0.5605,Otros actores
+58,Bernardino Paredes,0.8834,0.3991,Otros actores
+59,Bernardo Balboa,0.1787,0.6414,Otros actores
+60,Bernardo Real,0.3362,0.1163,Otros actores
+61,Blas Pedroza,0.7755,0.115,Otros actores
+62,Cristobal Hernandez,0.7047,0.4405,Otros actores
+63,Cristobal Jimenez Porcel,0.3159,0.361,Otros actores
+64,Cristobal Jimenez Valderrama,0.6168,0.2782,Otros actores
+65,Cristobal Medina,0.6091,0.8689,Otros actores
+66,Cristobal Sanchez Serrano,0.5138,0.6838,Grupo 1: Santillana
+67,Cristobal Soto,0.4634,0.3335,Otros actores
+68,Cristobal Teran,0.3666,0.4125,Otros actores
+69,Diego Beltran,0.2403,0.611,Otros actores
+70,Diego Bojorquez,0.6097,0.5619,Otros actores
+71,Diego Castillo,0.1663,0.7931,Otros actores
+72,Diego Cobos,0.7734,0.373,Otros actores
+73,Diego Correa,0.2409,0.0407,Otros actores
+74,Diego Echagoyan,0.4283,0.6786,Otros actores
+75,Diego Funez Bonilla,0.855,0.27,Otros actores
+76,Diego Gomez Salazar,0.4869,0.111,Otros actores
+77,Diego Guzman,0.6553,0.1707,Otros actores
+78,Diego Lesmes,0.8133,0.7945,Otros actores
+79,Diego Mateos Galiano,0.4887,0.5264,Otros actores
+80,Diego Rodriguez Urban,0.4756,0.8499,Otros actores
+81,Diego Sanchez Zamora,0.2504,0.3531,Otros actores
+82,Diego Santistevan,0.4568,0.3048,Otros actores
+83,Diego Suares,0.5484,0.7801,Otros actores
+84,Diego Veedor,0.3092,0.7264,Otros actores
+85,Domingo Alonso,0.3441,0.0521,Otros actores
+86,Domingo Catachola,0.2702,0.3365,Otros actores
+87,Domingo Iriarte,0.865,0.5503,Otros actores
+88,Domingo Puerto,0.1478,0.7613,Otros actores
+89,Domingo San Pedro,0.0812,0.5942,Otros actores
+90,Enrique Rodriguez,0.615,0.0754,Otros actores
+91,Esteban Bernal,0.0688,0.4626,Otros actores
+92,Esteban Martinez Ruda,0.7857,0.8485,Otros actores
+93,Felipe Fuentes,0.084,0.2898,Otros actores
+94,Felipe Martinez,0.7387,0.76,Otros actores
+95,Felipe Mora,0.5097,0.1457,Otros actores
+96,Fernando Carrillo,0.7086,0.0317,Otros actores
+97,Fernando Centeno,0.7151,0.7102,Otros actores
+98,Fernando Cortes Herrero,0.6191,0.1958,Otros actores
+99,Fernando Coterillo,0.2267,0.7948,Otros actores
+100,Fernando Mesa,0.4876,0.6701,Otros actores
+101,Fernando Pulgarin,0.839,0.2271,Otros actores
+102,Fernando Valdez Topete,0.6144,0.4492,Otros actores
+103,Francisco Armenta,0.4266,0.7497,Grupo 1: Santillana
+104,Francisco Carrasco,0.5148,0.9468,Otros actores
+105,Francisco Carvajal,0.317,0.149,Otros actores
+106,Francisco Diaz Montoya,0.623,0.0359,Otros actores
+107,Francisco Galvan,0.6828,0.6592,Otros actores
+108,Francisco Gascon,0.4231,0.9379,Otros actores
+109,Francisco Gutierrez,0.4663,0.0828,Otros actores
+110,Francisco Jimenez,0.8925,0.5542,Otros actores
+111,Francisco Jurado,0.7,0.3602,Otros actores
+112,Francisco Largache,0.7588,0.2806,Otros actores
+113,Francisco Leos,0.8984,0.5041,Otros actores
+114,Francisco Lopez Gavilan,0.9078,0.3567,Otros actores
+115,Francisco Lopez Lobo,0.4461,0.5116,Otros actores
+116,Francisco Lopez Paramo,0.8806,0.7324,Otros actores
+117,Francisco Maldonado,0.6734,0.5166,Grupo 3: Red Atlántica
+118,Francisco Martin Mar,0.2128,0.244,Otros actores
+119,Francisco Mata,0.5785,0.581,Otros actores
+120,Francisco Medina Reinoso,0.5416,0.1939,Otros actores
+121,Francisco Mejia,0.1828,0.4048,Otros actores
+122,Francisco Mezquita,0.8209,0.2599,Otros actores
+123,Francisco Otero,0.2729,0.8116,Otros actores
+124,Francisco Paez,0.9137,0.6505,Otros actores
+125,Francisco Pulgarin,0.8472,0.1852,Otros actores
+126,Francisco Ramirez Arellano,0.6137,0.1076,Otros actores
+127,Francisco Requena el Mozo,0.4278,0.8596,Otros actores
+128,Francisco Requena el Viejo,0.4054,0.838,Otros actores
+129,Francisco Rodriguez Jordan,0.4744,0.3655,Otros actores
+130,Francisco Rodriguez Tejada,0.7957,0.8229,Otros actores
+131,Francisco Rosales,0.6116,0.7709,Otros actores
+132,Francisco Ruiz,0.9397,0.5243,Otros actores
+133,Francisco Santiago,0.1688,0.8364,Otros actores
+134,Francisco Santos Garcia,0.0759,0.4434,Otros actores
+135,Francisco Santos Salas,0.6597,0.9395,Otros actores
+136,Francisco Solis,0.0495,0.3904,Otros actores
+137,Francisco Toro,0.2343,0.3959,Otros actores
+138,Francisco Torres,0.2034,0.5021,Otros actores
+139,Gabriel Barrera,0.7902,0.1298,Otros actores
+140,Gabriel Hernandez,0.1906,0.4381,Otros actores
+141,Gabriel Ibanez,0.2847,0.2855,Otros actores
+142,Gabriel Pena,0.459,0.9021,Otros actores
+143,Gabriel Perales,0.6874,0.6809,Otros actores
+144,Gabriel Rodriguez,0.9091,0.6033,Otros actores
+145,Gabriel Santillana,0.4904,0.7926,Grupo 1: Santillana
+146,Garcia Bueno Montes de Oca,0.35,0.7237,Otros actores
+147,Gaspar Agoitia,0.3866,0.8355,Otros actores
+148,Gaspar Calva,0.5007,0.9034,Otros actores
+149,Gaspar Garcia Gandara,0.6874,0.08,Otros actores
+150,Gaspar Gonzalez Marante,0.1782,0.5554,Otros actores
+151,Gaspar Gutierrez,0.276,0.5862,Otros actores
+152,Gaspar Herrera Palomino,0.1013,0.5359,Otros actores
+153,Gaspar Reyes Barbosa,0.6178,0.4684,Otros actores
+154,Gines Herrera Orta,0.9488,0.4231,Otros actores
+155,Gonzalo Gutierrez Gil,0.2831,0.1813,Otros actores
+156,Gonzalo Solorzano,0.3675,0.6427,Otros actores
+157,Gregorio Arias Aranguren,0.4259,0.1283,Otros actores
+158,Heriberto Castaneda,0.1034,0.1799,Otros actores
+159,Ines Galvez,0.3606,0.9054,Otros actores
+160,Jeronimo Aresti,0.4676,0.4989,Otros actores
+161,Jeronimo Calar Irolo,0.5365,0.5132,Grupo 2: Lamadriz-Calar
+162,Jeronimo Hernandez,0.6075,0.4294,Otros actores
+163,Jeronimo Matella,0.5709,0.112,Otros actores
+164,Jorge Montoya,0.0722,0.6332,Otros actores
+165,Jorge Veneciano,0.1106,0.7295,Otros actores
+166,Jose Echagoyan el Viejo,0.4312,0.6441,Otros actores
+167,Jose Farfan,0.6288,0.602,Grupo 3: Red Atlántica
+168,Jose Juarez,0.1987,0.1029,Otros actores
+169,Jose Sarnosa,0.5205,0.7738,Otros actores
+170,Juan Antonio,0.0442,0.4323,Otros actores
+171,Juan Arteaga,0.5416,0.2844,Otros actores
+172,Juan Aza,0.2034,0.3755,Otros actores
+173,Juan Balbiso,0.705,0.7324,Otros actores
+174,Juan Bautista,0.8415,0.7315,Otros actores
+175,Juan Bautista Avila,0.7512,0.0686,Otros actores
+176,Juan Bautista Balbi,0.9313,0.4145,Otros actores
+177,Juan Bautista Benques,0.8209,0.4025,Otros actores
+178,Juan Bautista Magreda,0.2084,0.6568,Otros actores
+179,Juan Bautista Porras,0.593,0.0841,Otros actores
+180,Juan Begil,0.2194,0.4068,Otros actores
+181,Juan Calderon,0.2937,0.9005,Otros actores
+182,Juan Castillete,0.7306,0.1399,Otros actores
+183,Juan Castillo,0.1821,0.8182,Otros actores
+184,Juan Castillo Torres,0.5249,0.8552,Otros actores
+185,Juan Cerezo Salamanca,0.3902,0.2703,Otros actores
+186,Juan Contreras,0.2603,0.8962,Otros actores
+187,Juan Crespo Carrillo,0.2294,0.2016,Otros actores
+188,Juan Dominguez Sequeros,0.5363,0.6322,Otros actores
+189,Juan Eguia,0.4412,0.3485,Otros actores
+190,Juan Elorza,0.4941,0.3669,Otros actores
+191,Juan Espinoza,0.85,0.401,Otros actores
+192,Juan Esteban Real,0.2185,0.6788,Otros actores
+193,Juan Fernandez Jubetero,0.9401,0.6192,Otros actores
+194,Juan Fernandez Reguera,0.4525,0.5513,Otros actores
+195,Juan Fernandez Salazar,0.6288,0.8558,Otros actores
+196,Juan Figueroa,0.2905,0.7551,Otros actores
+197,Juan Fuente,0.4041,0.1245,Otros actores
+198,Juan Gonzalez Rivera,0.8822,0.2921,Otros actores
+199,Juan Gonzalez Saborido,0.1306,0.742,Otros actores
+200,Juan Guevara,0.5212,0.7379,Otros actores
+201,Juan Iciar,0.4433,0.1802,Otros actores
+202,Juan Iriarte,0.3137,0.8986,Otros actores
+203,Juan Lapuente,0.2687,0.3917,Otros actores
+204,Juan Lopez Borricon,0.9016,0.664,Otros actores
+205,Juan Loredo,0.4306,0.3716,Otros actores
+206,Juan Luzon,0.8481,0.6389,Otros actores
+207,Juan Manzo,0.8603,0.7256,Otros actores
+208,Juan Martinez Plaza,0.5073,0.0359,Otros actores
+209,Juan Masaya,0.8526,0.5869,Otros actores
+210,Juan Melendez,0.3066,0.3297,Otros actores
+211,Juan Moreno,0.4952,0.7181,Otros actores
+212,Juan Ortega,0.5943,0.3293,Otros actores
+213,Juan Pastrana,0.1566,0.6669,Otros actores
+214,Juan Pedro Yssa,0.169,0.5797,Otros actores
+215,Juan Pena Arrieta,0.1878,0.1626,Otros actores
+216,Juan Perez Basurto,0.3319,0.3278,Otros actores
+217,Juan Pretel Cobos,0.4562,0.2368,Otros actores
+218,Juan Puerto,0.1976,0.7426,Otros actores
+219,Juan Rincon,0.7234,0.3095,Otros actores
+220,Juan Rojas,0.5387,0.1009,Otros actores
+221,Juan Rueda Tejedo,0.0704,0.322,Otros actores
+222,Juan Ruz,0.9563,0.5507,Otros actores
+223,Juan Sanchez Rivero,0.6459,0.8788,Otros actores
+224,Juan Simon Garcia,0.5703,0.0386,Otros actores
+225,Juan Sotelo Betances,0.9613,0.4694,Otros actores
+226,Juan Teran,0.4269,0.4593,Grupo 2: Lamadriz-Calar
+227,Juan Unzueta,0.7763,0.2189,Otros actores
+228,Juan Valdez,0.7454,0.6002,Otros actores
+229,Juan Vargas Vega,0.4143,0.7131,Otros actores
+230,Juan Villacastin,0.7371,0.2175,Otros actores
+231,Juan Villavicencio,0.1634,0.1067,Otros actores
+232,Juan Zavala,0.4917,0.9491,Otros actores
+233,Julian Gascon,0.4221,0.9005,Otros actores
+234,Lazaro Leal,0.2134,0.4607,Otros actores
+235,Lorenzo Aldana,0.2174,0.4834,Otros actores
+236,Lorenzo Alonso,0.3741,0.3834,Otros actores
+237,Lorenzo Espejares,0.4184,0.0503,Otros actores
+238,Lorenzo Hevia,0.5934,0.4921,Otros actores
+239,Lorenzo Pajares,0.3906,0.0474,Otros actores
+240,Luis Baeza,0.1259,0.6688,Otros actores
+241,Luis Hernandez Escudero,0.8544,0.7799,Otros actores
+242,Luis Sanchez Vergara,0.5109,0.0966,Otros actores
+243,Luis Santacruz,0.8077,0.4914,Otros actores
+244,Luis Torres,0.7881,0.2854,Otros actores
+245,Luis Valdez,0.5593,0.4014,Otros actores
+246,Manuel Alvarez,0.6729,0.2668,Otros actores
+247,Manuel Pinto Correa,0.3406,0.2285,Otros actores
+248,Manuel Rodriguez Chavez,0.3606,0.1587,Otros actores
+249,Manuel Rodriguez Matamoros,0.1897,0.7016,Otros actores
+250,Manuel Villanueva,0.3697,0.851,Otros actores
+251,Marcial Arnesto,0.0924,0.6607,Otros actores
+252,Marcos Hernandez,0.2779,0.889,Otros actores
+253,Martin Azpurua,0.1696,0.5347,Otros actores
+254,Martin Azua,0.4498,0.6399,Otros actores
+255,Martin Cestona,0.2915,0.6202,Otros actores
+256,Martin Diaz Cumplido,0.5571,0.8883,Otros actores
+257,Martin Enriquez,0.8079,0.7508,Otros actores
+258,Martin Ezquerra,0.3249,0.5557,Otros actores
+259,Martin Gil,0.0408,0.5085,Otros actores
+260,Martin Perez Dudagoitia,0.5363,0.2334,Otros actores
+261,Martin Ruiz Zavala,0.4026,0.651,Otros actores
+262,Martin Sanchez Vera,0.4566,0.4193,Otros actores
+263,Martin Zarobe,0.2387,0.3779,Otros actores
+264,Mateo Alegria Antonana,0.2297,0.5956,Otros actores
+265,Mateo Reyes,0.1718,0.6847,Otros actores
+266,Matias Arguelles,0.3675,0.3531,Otros actores
+267,Matias Castillo,0.8097,0.1544,Otros actores
+268,Matias Herrera,0.5822,0.8991,Otros actores
+269,Matias Pardo,0.3926,0.7469,Otros actores
+270,Melchor Cuellar,0.7459,0.691,Otros actores
+271,Melchor Mendoza,0.4474,0.4458,Otros actores
+272,Melchor Reyes,0.3065,0.2137,Otros actores
+273,Miguel Gonzalez Farias,0.6644,0.794,Otros actores
+274,Miguel Gutierrez Caballero,0.1953,0.2474,Otros actores
+275,Miguel Oviedo,0.1471,0.6234,Otros actores
+276,Miguel Ruiz,0.4675,0.8759,Otros actores
+277,Miguel Serrano,0.7317,0.0858,Otros actores
+278,Pascual Rada,0.2194,0.559,Otros actores
+279,Pedro Adriancen,0.3349,0.8319,Otros actores
+280,Pedro Arizmendi Gogorron,0.4869,0.8712,Otros actores
+281,Pedro Balbi Valle,0.9471,0.3732,Otros actores
+282,Pedro Camacho Bravo,0.524,0.4206,Otros actores
+283,Pedro Carmona Tamariz,0.1524,0.4227,Otros actores
+284,Pedro Diez Campo,0.4504,0.6631,Grupo 1: Santillana
+285,Pedro Escobar,0.5092,0.6124,Grupo 2: Lamadriz-Calar
+286,Pedro Espinoza Monteros,0.6103,0.8071,Otros actores
+287,Pedro Esquivel Albornoz,0.4034,0.6262,Otros actores
+288,Pedro Gomez Amaya,0.5753,0.9448,Otros actores
+289,Pedro Gonzalez,0.8133,0.8179,Otros actores
+290,Pedro Lamadriz,0.3258,0.4845,Grupo 2: Lamadriz-Calar
+291,Pedro Lopez Borricon,0.1074,0.2463,Otros actores
+292,Pedro Mero,0.1869,0.4713,Otros actores
+293,Pedro Nieto,0.2138,0.4309,Otros actores
+294,Pedro Olano,0.5803,0.2093,Otros actores
+295,Pedro Ontiveros,0.5439,0.0317,Otros actores
+296,Pedro Pedroza,0.4722,0.9476,Otros actores
+297,Pedro Reguera,0.5694,0.6216,Otros actores
+298,Pedro Rueda,0.2612,0.191,Otros actores
+299,Pedro Salazar,0.3169,0.6052,Otros actores
+300,Pedro Salgado,0.716,0.1103,Otros actores
+301,Pedro Sebastian el Viejo,0.2072,0.3239,Otros actores
+302,Pedro Tirado,0.9322,0.643,Otros actores
+303,Pedro Vallejo,0.1988,0.5811,Otros actores
+304,Pedro Vallejo Salinas,0.2131,0.6096,Otros actores
+305,Pedro Velasco,0.9022,0.7208,Otros actores
+306,Rafael Gonzalez,0.1245,0.8166,Otros actores
+307,Rodrigo Alonso,0.8193,0.1876,Otros actores
+308,Rodrigo Aza,0.3122,0.5715,Otros actores
+309,Rodrigo Fernandez Juraldo,0.4476,0.6087,Otros actores
+310,Rodrigo Ruiz,0.4659,0.1337,Otros actores
+311,Santiago Iriarte,0.3521,0.8662,Otros actores
+312,Santiago Sombrerero,0.9212,0.2982,Otros actores
+313,Santos Perez Basterolaza,0.1191,0.5985,Otros actores
+314,Sebastian Castro,0.7008,0.1544,Otros actores
+315,Sebastian Enriquez,0.2353,0.1197,Otros actores
+316,Sebastian Garcia Carranco,0.8712,0.2155,Otros actores
+317,Sebastian Gomez Cordero,0.9625,0.5176,Otros actores
+318,Sebastian Oyarzabal,0.3895,0.6634,Otros actores
+319,Simon Enriquez Baez,0.571,0.6599,Grupo 3: Red Atlántica
+320,Simon Estebenes,0.5396,0.92,Otros actores
+321,Simon Garcia Becerril,0.4434,0.401,Otros actores
+322,Simon Luis,0.6025,0.8952,Otros actores
+323,Simon Rodriguez,0.4509,0.4718,Otros actores
+324,Simon Villavicencio,0.1618,0.1734,Otros actores
+325,Toribio Fernandez Celis,0.5947,0.7026,Otros actores
