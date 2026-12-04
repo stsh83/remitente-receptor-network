@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comercio local, red global | Red de minerales de San Luis Potosí</title>
+  <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --panel: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f172a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    header h1 { font-size: 1.1rem; font-weight: 600; }
+    header p { font-size: 0.8rem; color: #cbd5e1; }
+    .controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    input, select, button {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    button {
+      background: #334155;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background: #475569; }
+    main {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+    #network {
+      flex: 1;
+      height: 100%;
+      background: #ffffff;
+    }
+    aside {
+      width: 320px;
+      background: var(--panel);
+      border-left: 1px solid var(--border);
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      background: #f8fafc;
+    }
+    .card h2 { font-size: 0.95rem; margin-bottom: 8px; color: var(--accent); }
+    .card p, .card li { font-size: 0.85rem; line-height: 1.45; color: #334155; }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      margin-bottom: 6px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .stat {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px;
+      text-align: center;
+    }
+    .stat strong { display: block; font-size: 1rem; color: var(--accent); }
+    .stat span { font-size: 0.72rem; color: var(--muted); }
+    .downloads a {
+      display: inline-block;
+      margin-right: 8px;
+      margin-top: 4px;
+      font-size: 0.8rem;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .downloads a:hover { text-decoration: underline; }
+    @media (max-width: 768px) {
+      main { flex-direction: column; }
+      aside { width: 100%; height: 40%; border-left: none; border-top: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Comercio local, red global (San Luis Potosí – Ciudad de México)</h1>
+      <p>Red de circulación de oro y plata a comienzos del siglo XVII · 325 actores</p>
+    </div>
+    <div class="controls">
+      <input type="text" id="searchInput" list="actorsList" placeholder="Buscar actor..." />
+      <datalist id="actorsList"></datalist>
+      <button onclick="buscarActor()">Buscar</button>
+      <select id="groupFilter" onchange="filtrarGrupo()">
+        <option value="all">Toda la red (325 nodos)</option>
+        <option value="k3">Solo núcleo k=3 (grupos mercantiles)</option>
+        <option value="Grupo 1: Santillana">Grupo 1: Santillana</option>
+        <option value="Grupo 2: Lamadriz-Calar">Grupo 2: Lamadriz-Calar</option>
+        <option value="Grupo 3: Red Atlántica">Grupo 3: Red Atlántica</option>
+      </select>
+      <button onclick="network.fit()">Centrar</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="network"></div>
+    <aside>
+      <div class="card" id="nodeInfo">
+        <h2>Información del actor</h2>
+        <p>Haz clic sobre cualquier nodo del grafo para ver sus conexiones, envíos y grupo mercantil.</p>
+      </div>
+
+      <div class="card">
+        <h2>Leyenda (Núcleo k=3)</h2>
+        <div class="legend-item"><span class="dot" style="background:#2563eb;"></span> Grupo 1: Santillana</div>
+        <div class="legend-item"><span class="dot" style="background:#d97706;"></span> Grupo 2: Lamadriz-Calar</div>
+        <div class="legend-item"><span class="dot" style="background:#dc2626;"></span> Grupo 3: Red Atlántica</div>
+        <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span> Otros actores (componentes y periferia)</div>
+      </div>
+
+      <div class="card">
+        <h2>Sobre esta red</h2>
+        <p>
+          Reconstrucción basada en los registros de remisión de minerales de San Luis Potosí hacia la Ciudad de México (1618–1623), publicada en <em>Comercio local, red global</em> (Serrano Hernández, 2018).
+        </p>
+        <div class="downloads">
+          <a href="Data/nodos.csv" download>Descargar nodos.csv</a>
+          <a href="Data/aristas.csv" download>Descargar aristas.csv</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    let network = null;
+    let allNodes = [];
+    let allEdges = [];
+    let nodesDataset = new vis.DataSet();
+    let edgesDataset = new vis.DataSet();
+
+    const GROUP_COLORS = {
+      "Grupo 1: Santillana": "#2563eb",
+      "Grupo 2: Lamadriz-Calar": "#d97706",
+      "Grupo 3: Red Atlántica": "#dc2626",
+      "Otros actores": "#94a3b8"
+    };
+
+    fetch("red.json")
+      .then(res => res.json())
+      .then(data => {
+        const datalist = document.getElementById("actorsList");
+
+        allNodes = data.nodes.map(n => {
+          const opt = document.createElement("option");
+          opt.value = n.label;
+          datalist.appendChild(opt);
+
+          const isK3 = n.group !== "Otros actores";
+          return {
+            id: n.id,
+            label: n.label,
+            x: n.x * 1500,
+            y: n.y * 1500,
+            group: n.group,
+            color: {
+              background: GROUP_COLORS[n.group] || "#94a3b8",
+              border: "#1e293b",
+              highlight: { background: "#fde047", border: "#0f172a" }
+            },
+            size: isK3 ? 16 : 9,
+            font: { size: isK3 ? 14 : 10, color: "#1e293b" }
+          };
+        });
+
+        allEdges = data.edges.map((e, idx) => ({
+          id: idx,
+          from: e.source,
+          to: e.target,
+          value: e.weight,
+          title: `Peso: ${e.weight}`,
+          arrows: "to",
+          color: { color: "#cbd5e1", highlight: "#0f172a" },
+          scaling: { min: 1, max: 6 }
+        }));
+
+        nodesDataset.add(allNodes);
+        edgesDataset.add(allEdges);
+
+        const container = document.getElementById("network");
+        const options = {
+          physics: { enabled: false },
+          interaction: {
+            hover: true,
+            tooltipDelay: 150,
+            navigationButtons: false
+          },
+          edges: {
+            smooth: { type: "continuous" }
+          }
+        };
+
+        network = new vis.Network(container, { nodes: nodesDataset, edges: edgesDataset }, options);
+        network.fit();
+
+        network.on("click", params => {
+          if (params.nodes.length > 0) {
+            mostrarDetalleNodo(params.nodes[0]);
+          }
+        });
+      })
+      .catch(err => {
+        document.getElementById("nodeInfo").innerHTML =
+          `<h2>Error al cargar red.json</h2><p>Asegúrate de abrir esta página desde un servidor web (GitHub Pages o <code>python -m http.server</code>).</p>`;
+        console.error(err);
+      });
+
+    function mostrarDetalleNodo(nodeId) {
+      const nodo = allNodes.find(n => n.id === nodeId);
+      if (!nodo) return;
+
+      const salientes = allEdges.filter(e => e.from === nodeId);
+      const entrantes = allEdges.filter(e => e.to === nodeId);
+      const pesoTotal = [...salientes, ...entrantes].reduce((acc, e) => acc + e.value, 0);
+
+      document.getElementById("nodeInfo").innerHTML = `
+        <h2>${nodo.label}</h2>
+        <p><strong>Grupo:</strong> ${nodo.group}</p>
+        <div class="stat-grid">
+          <div class="stat"><strong>${salientes.length}</strong><span>Envíos (salientes)</span></div>
+          <div class="stat"><strong>${entrantes.length}</strong><span>Recepciones (entrantes)</span></div>
+          <div class="stat"><strong>${pesoTotal}</strong><span>Peso acumulado</span></div>
+          <div class="stat"><strong>#${nodo.id}</strong><span>ID en Pajek</span></div>
+        </div>
+      `;
+    }
+
+    function buscarActor() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      if (!query) return;
+      const encontrado = allNodes.find(n => n.label.toLowerCase().includes(query));
+      if (encontrado) {
+        network.focus(encontrado.id, { scale: 1.5, animation: true });
+        network.selectNodes([encontrado.id]);
+        mostrarDetalleNodo(encontrado.id);
+      } else {
+        alert("No se encontró ningún actor con ese nombre.");
+      }
+    }
+
+    function filtrarGrupo() {
+      const val = document.getElementById("groupFilter").value;
+      let filtrados = allNodes;
+
+      if (val === "k3") {
+        filtrados = allNodes.filter(n => n.group !== "Otros actores");
+      } else if (val !== "all") {
+        filtrados = allNodes.filter(n => n.group === val);
+      }
+
+      const idsVisibles = new Set(filtrados.map(n => n.id));
+      const aristasVisibles = allEdges.filter(e => idsVisibles.has(e.from) && idsVisibles.has(e.to));
+
+      nodesDataset.clear();
+      edgesDataset.clear();
+      nodesDataset.add(filtrados);
+      edgesDataset.add(aristasVisibles);
+      network.fit();
+    }
+  </script>
+</body>
+</html>

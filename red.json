@@ -1,0 +1,4963 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Agustin Medina",
+      "x": 0.8444,
+      "y": 0.1274,
+      "group": "Otros actores"
+    },
+    {
+      "id": 2,
+      "label": "Alonso Asturias",
+      "x": 0.6772,
+      "y": 0.0879,
+      "group": "Otros actores"
+    },
+    {
+      "id": 3,
+      "label": "Alonso Castillo",
+      "x": 0.7072,
+      "y": 0.7614,
+      "group": "Otros actores"
+    },
+    {
+      "id": 4,
+      "label": "Alonso Espinoza",
+      "x": 0.2389,
+      "y": 0.8623,
+      "group": "Otros actores"
+    },
+    {
+      "id": 5,
+      "label": "Alonso Estudillo",
+      "x": 0.6428,
+      "y": 0.0538,
+      "group": "Otros actores"
+    },
+    {
+      "id": 6,
+      "label": "Alonso Guajardo Fajardo",
+      "x": 0.3356,
+      "y": 0.4068,
+      "group": "Otros actores"
+    },
+    {
+      "id": 7,
+      "label": "Alonso Guajardo Mejia",
+      "x": 0.3441,
+      "y": 0.3876,
+      "group": "Otros actores"
+    },
+    {
+      "id": 8,
+      "label": "Alonso Nunez Cerda",
+      "x": 0.6262,
+      "y": 0.9304,
+      "group": "Otros actores"
+    },
+    {
+      "id": 9,
+      "label": "Alonso Rodriguez",
+      "x": 0.6094,
+      "y": 0.374,
+      "group": "Otros actores"
+    },
+    {
+      "id": 10,
+      "label": "Alonso Sanchez Cabezuelo",
+      "x": 0.5581,
+      "y": 0.0975,
+      "group": "Otros actores"
+    },
+    {
+      "id": 11,
+      "label": "Alonso Tello Guzman",
+      "x": 0.7616,
+      "y": 0.1534,
+      "group": "Otros actores"
+    },
+    {
+      "id": 12,
+      "label": "Alonso Urrieta",
+      "x": 0.0925,
+      "y": 0.3962,
+      "group": "Otros actores"
+    },
+    {
+      "id": 13,
+      "label": "Alonso Velasco",
+      "x": 0.8847,
+      "y": 0.768,
+      "group": "Otros actores"
+    },
+    {
+      "id": 14,
+      "label": "Alvaro Armenta",
+      "x": 0.448,
+      "y": 0.8428,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 15,
+      "label": "Alvaro Lorenzana",
+      "x": 0.139,
+      "y": 0.281,
+      "group": "Otros actores"
+    },
+    {
+      "id": 16,
+      "label": "Alvaro Martin Tamayo",
+      "x": 0.1149,
+      "y": 0.4709,
+      "group": "Otros actores"
+    },
+    {
+      "id": 17,
+      "label": "Andres Arias",
+      "x": 0.1872,
+      "y": 0.8605,
+      "group": "Otros actores"
+    },
+    {
+      "id": 18,
+      "label": "Andres Asti",
+      "x": 0.0971,
+      "y": 0.7069,
+      "group": "Otros actores"
+    },
+    {
+      "id": 19,
+      "label": "Andres Gutierrez",
+      "x": 0.8459,
+      "y": 0.3235,
+      "group": "Otros actores"
+    },
+    {
+      "id": 20,
+      "label": "Andres Jeronimo Sufia",
+      "x": 0.7175,
+      "y": 0.5741,
+      "group": "Otros actores"
+    },
+    {
+      "id": 21,
+      "label": "Andres Merino Guzman",
+      "x": 0.0765,
+      "y": 0.494,
+      "group": "Otros actores"
+    },
+    {
+      "id": 22,
+      "label": "Andres Rodriguez Miranda",
+      "x": 0.4766,
+      "y": 0.7632,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 23,
+      "label": "Andres Saez Villanueva",
+      "x": 0.595,
+      "y": 0.9366,
+      "group": "Otros actores"
+    },
+    {
+      "id": 24,
+      "label": "Andres Salceda",
+      "x": 0.2874,
+      "y": 0.3524,
+      "group": "Otros actores"
+    },
+    {
+      "id": 25,
+      "label": "Antonio Aguilar",
+      "x": 0.14,
+      "y": 0.2189,
+      "group": "Otros actores"
+    },
+    {
+      "id": 26,
+      "label": "Antonio Bautista",
+      "x": 0.6316,
+      "y": 0.8307,
+      "group": "Otros actores"
+    },
+    {
+      "id": 27,
+      "label": "Antonio Calderon",
+      "x": 0.6944,
+      "y": 0.8885,
+      "group": "Otros actores"
+    },
+    {
+      "id": 28,
+      "label": "Antonio Espinoza Sarabia",
+      "x": 0.9369,
+      "y": 0.4858,
+      "group": "Otros actores"
+    },
+    {
+      "id": 29,
+      "label": "Antonio Garcia",
+      "x": 0.5359,
+      "y": 0.8855,
+      "group": "Otros actores"
+    },
+    {
+      "id": 30,
+      "label": "Antonio Hernandez",
+      "x": 0.5315,
+      "y": 0.4497,
+      "group": "Otros actores"
+    },
+    {
+      "id": 31,
+      "label": "Antonio Luque",
+      "x": 0.3397,
+      "y": 0.9297,
+      "group": "Otros actores"
+    },
+    {
+      "id": 32,
+      "label": "Antonio Madueno",
+      "x": 0.4986,
+      "y": 0.561,
+      "group": "Grupo 2: Lamadriz-Calar"
+    },
+    {
+      "id": 33,
+      "label": "Antonio Maldonado Zapata el Viejo",
+      "x": 0.8994,
+      "y": 0.433,
+      "group": "Otros actores"
+    },
+    {
+      "id": 34,
+      "label": "Antonio Marquez",
+      "x": 0.2656,
+      "y": 0.8408,
+      "group": "Otros actores"
+    },
+    {
+      "id": 35,
+      "label": "Antonio Regil",
+      "x": 0.732,
+      "y": 0.8747,
+      "group": "Otros actores"
+    },
+    {
+      "id": 36,
+      "label": "Antonio Rodriguez",
+      "x": 0.8447,
+      "y": 0.5041,
+      "group": "Otros actores"
+    },
+    {
+      "id": 37,
+      "label": "Antonio Sanchez",
+      "x": 0.2855,
+      "y": 0.1048,
+      "group": "Otros actores"
+    },
+    {
+      "id": 38,
+      "label": "Antonio Santillana",
+      "x": 0.5154,
+      "y": 0.8897,
+      "group": "Otros actores"
+    },
+    {
+      "id": 39,
+      "label": "Antonio Soto",
+      "x": 0.3438,
+      "y": 0.6168,
+      "group": "Otros actores"
+    },
+    {
+      "id": 40,
+      "label": "Antonio Urrutia Vergara",
+      "x": 0.9366,
+      "y": 0.5677,
+      "group": "Otros actores"
+    },
+    {
+      "id": 41,
+      "label": "Baltazar Aguero",
+      "x": 0.8264,
+      "y": 0.1624,
+      "group": "Otros actores"
+    },
+    {
+      "id": 42,
+      "label": "Baltazar Herrera",
+      "x": 0.1425,
+      "y": 0.4607,
+      "group": "Otros actores"
+    },
+    {
+      "id": 43,
+      "label": "Baltazar Martinez",
+      "x": 0.2637,
+      "y": 0.0975,
+      "group": "Otros actores"
+    },
+    {
+      "id": 44,
+      "label": "Baltazar Perez Andrada",
+      "x": 0.7515,
+      "y": 0.3996,
+      "group": "Otros actores"
+    },
+    {
+      "id": 45,
+      "label": "Baltazar Ruiz",
+      "x": 0.2219,
+      "y": 0.1434,
+      "group": "Otros actores"
+    },
+    {
+      "id": 46,
+      "label": "Bartolome Bocardo",
+      "x": 0.3897,
+      "y": 0.7777,
+      "group": "Otros actores"
+    },
+    {
+      "id": 47,
+      "label": "Bartolome Bravo",
+      "x": 0.4484,
+      "y": 0.9299,
+      "group": "Otros actores"
+    },
+    {
+      "id": 48,
+      "label": "Bartolome Bustamante",
+      "x": 0.2139,
+      "y": 0.8461,
+      "group": "Otros actores"
+    },
+    {
+      "id": 49,
+      "label": "Bartolome Leon",
+      "x": 0.1149,
+      "y": 0.2936,
+      "group": "Otros actores"
+    },
+    {
+      "id": 50,
+      "label": "Bartolome Rodriguez Rendon",
+      "x": 0.8063,
+      "y": 0.3576,
+      "group": "Otros actores"
+    },
+    {
+      "id": 51,
+      "label": "Beltran Arizmendi",
+      "x": 0.1076,
+      "y": 0.7848,
+      "group": "Otros actores"
+    },
+    {
+      "id": 52,
+      "label": "Benito Ramirez",
+      "x": 0.1894,
+      "y": 0.6139,
+      "group": "Otros actores"
+    },
+    {
+      "id": 53,
+      "label": "Benito Torres",
+      "x": 0.6875,
+      "y": 0.9289,
+      "group": "Otros actores"
+    },
+    {
+      "id": 54,
+      "label": "Bernabe Cerecedo",
+      "x": 0.7182,
+      "y": 0.7876,
+      "group": "Otros actores"
+    },
+    {
+      "id": 55,
+      "label": "Bernabe Soto",
+      "x": 0.6242,
+      "y": 0.7252,
+      "group": "Otros actores"
+    },
+    {
+      "id": 56,
+      "label": "Bernardino Amunarriz",
+      "x": 0.1981,
+      "y": 0.2902,
+      "group": "Otros actores"
+    },
+    {
+      "id": 57,
+      "label": "Bernardino Palenzuela Zurbaran",
+      "x": 0.5893,
+      "y": 0.5605,
+      "group": "Otros actores"
+    },
+    {
+      "id": 58,
+      "label": "Bernardino Paredes",
+      "x": 0.8834,
+      "y": 0.3991,
+      "group": "Otros actores"
+    },
+    {
+      "id": 59,
+      "label": "Bernardo Balboa",
+      "x": 0.1787,
+      "y": 0.6414,
+      "group": "Otros actores"
+    },
+    {
+      "id": 60,
+      "label": "Bernardo Real",
+      "x": 0.3362,
+      "y": 0.1163,
+      "group": "Otros actores"
+    },
+    {
+      "id": 61,
+      "label": "Blas Pedroza",
+      "x": 0.7755,
+      "y": 0.115,
+      "group": "Otros actores"
+    },
+    {
+      "id": 62,
+      "label": "Cristobal Hernandez",
+      "x": 0.7047,
+      "y": 0.4405,
+      "group": "Otros actores"
+    },
+    {
+      "id": 63,
+      "label": "Cristobal Jimenez Porcel",
+      "x": 0.3159,
+      "y": 0.361,
+      "group": "Otros actores"
+    },
+    {
+      "id": 64,
+      "label": "Cristobal Jimenez Valderrama",
+      "x": 0.6168,
+      "y": 0.2782,
+      "group": "Otros actores"
+    },
+    {
+      "id": 65,
+      "label": "Cristobal Medina",
+      "x": 0.6091,
+      "y": 0.8689,
+      "group": "Otros actores"
+    },
+    {
+      "id": 66,
+      "label": "Cristobal Sanchez Serrano",
+      "x": 0.5138,
+      "y": 0.6838,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 67,
+      "label": "Cristobal Soto",
+      "x": 0.4634,
+      "y": 0.3335,
+      "group": "Otros actores"
+    },
+    {
+      "id": 68,
+      "label": "Cristobal Teran",
+      "x": 0.3666,
+      "y": 0.4125,
+      "group": "Otros actores"
+    },
+    {
+      "id": 69,
+      "label": "Diego Beltran",
+      "x": 0.2403,
+      "y": 0.611,
+      "group": "Otros actores"
+    },
+    {
+      "id": 70,
+      "label": "Diego Bojorquez",
+      "x": 0.6097,
+      "y": 0.5619,
+      "group": "Otros actores"
+    },
+    {
+      "id": 71,
+      "label": "Diego Castillo",
+      "x": 0.1663,
+      "y": 0.7931,
+      "group": "Otros actores"
+    },
+    {
+      "id": 72,
+      "label": "Diego Cobos",
+      "x": 0.7734,
+      "y": 0.373,
+      "group": "Otros actores"
+    },
+    {
+      "id": 73,
+      "label": "Diego Correa",
+      "x": 0.2409,
+      "y": 0.0407,
+      "group": "Otros actores"
+    },
+    {
+      "id": 74,
+      "label": "Diego Echagoyan",
+      "x": 0.4283,
+      "y": 0.6786,
+      "group": "Otros actores"
+    },
+    {
+      "id": 75,
+      "label": "Diego Funez Bonilla",
+      "x": 0.855,
+      "y": 0.27,
+      "group": "Otros actores"
+    },
+    {
+      "id": 76,
+      "label": "Diego Gomez Salazar",
+      "x": 0.4869,
+      "y": 0.111,
+      "group": "Otros actores"
+    },
+    {
+      "id": 77,
+      "label": "Diego Guzman",
+      "x": 0.6553,
+      "y": 0.1707,
+      "group": "Otros actores"
+    },
+    {
+      "id": 78,
+      "label": "Diego Lesmes",
+      "x": 0.8133,
+      "y": 0.7945,
+      "group": "Otros actores"
+    },
+    {
+      "id": 79,
+      "label": "Diego Mateos Galiano",
+      "x": 0.4887,
+      "y": 0.5264,
+      "group": "Otros actores"
+    },
+    {
+      "id": 80,
+      "label": "Diego Rodriguez Urban",
+      "x": 0.4756,
+      "y": 0.8499,
+      "group": "Otros actores"
+    },
+    {
+      "id": 81,
+      "label": "Diego Sanchez Zamora",
+      "x": 0.2504,
+      "y": 0.3531,
+      "group": "Otros actores"
+    },
+    {
+      "id": 82,
+      "label": "Diego Santistevan",
+      "x": 0.4568,
+      "y": 0.3048,
+      "group": "Otros actores"
+    },
+    {
+      "id": 83,
+      "label": "Diego Suares",
+      "x": 0.5484,
+      "y": 0.7801,
+      "group": "Otros actores"
+    },
+    {
+      "id": 84,
+      "label": "Diego Veedor",
+      "x": 0.3092,
+      "y": 0.7264,
+      "group": "Otros actores"
+    },
+    {
+      "id": 85,
+      "label": "Domingo Alonso",
+      "x": 0.3441,
+      "y": 0.0521,
+      "group": "Otros actores"
+    },
+    {
+      "id": 86,
+      "label": "Domingo Catachola",
+      "x": 0.2702,
+      "y": 0.3365,
+      "group": "Otros actores"
+    },
+    {
+      "id": 87,
+      "label": "Domingo Iriarte",
+      "x": 0.865,
+      "y": 0.5503,
+      "group": "Otros actores"
+    },
+    {
+      "id": 88,
+      "label": "Domingo Puerto",
+      "x": 0.1478,
+      "y": 0.7613,
+      "group": "Otros actores"
+    },
+    {
+      "id": 89,
+      "label": "Domingo San Pedro",
+      "x": 0.0812,
+      "y": 0.5942,
+      "group": "Otros actores"
+    },
+    {
+      "id": 90,
+      "label": "Enrique Rodriguez",
+      "x": 0.615,
+      "y": 0.0754,
+      "group": "Otros actores"
+    },
+    {
+      "id": 91,
+      "label": "Esteban Bernal",
+      "x": 0.0688,
+      "y": 0.4626,
+      "group": "Otros actores"
+    },
+    {
+      "id": 92,
+      "label": "Esteban Martinez Ruda",
+      "x": 0.7857,
+      "y": 0.8485,
+      "group": "Otros actores"
+    },
+    {
+      "id": 93,
+      "label": "Felipe Fuentes",
+      "x": 0.084,
+      "y": 0.2898,
+      "group": "Otros actores"
+    },
+    {
+      "id": 94,
+      "label": "Felipe Martinez",
+      "x": 0.7387,
+      "y": 0.76,
+      "group": "Otros actores"
+    },
+    {
+      "id": 95,
+      "label": "Felipe Mora",
+      "x": 0.5097,
+      "y": 0.1457,
+      "group": "Otros actores"
+    },
+    {
+      "id": 96,
+      "label": "Fernando Carrillo",
+      "x": 0.7086,
+      "y": 0.0317,
+      "group": "Otros actores"
+    },
+    {
+      "id": 97,
+      "label": "Fernando Centeno",
+      "x": 0.7151,
+      "y": 0.7102,
+      "group": "Otros actores"
+    },
+    {
+      "id": 98,
+      "label": "Fernando Cortes Herrero",
+      "x": 0.6191,
+      "y": 0.1958,
+      "group": "Otros actores"
+    },
+    {
+      "id": 99,
+      "label": "Fernando Coterillo",
+      "x": 0.2267,
+      "y": 0.7948,
+      "group": "Otros actores"
+    },
+    {
+      "id": 100,
+      "label": "Fernando Mesa",
+      "x": 0.4876,
+      "y": 0.6701,
+      "group": "Otros actores"
+    },
+    {
+      "id": 101,
+      "label": "Fernando Pulgarin",
+      "x": 0.839,
+      "y": 0.2271,
+      "group": "Otros actores"
+    },
+    {
+      "id": 102,
+      "label": "Fernando Valdez Topete",
+      "x": 0.6144,
+      "y": 0.4492,
+      "group": "Otros actores"
+    },
+    {
+      "id": 103,
+      "label": "Francisco Armenta",
+      "x": 0.4266,
+      "y": 0.7497,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 104,
+      "label": "Francisco Carrasco",
+      "x": 0.5148,
+      "y": 0.9468,
+      "group": "Otros actores"
+    },
+    {
+      "id": 105,
+      "label": "Francisco Carvajal",
+      "x": 0.317,
+      "y": 0.149,
+      "group": "Otros actores"
+    },
+    {
+      "id": 106,
+      "label": "Francisco Diaz Montoya",
+      "x": 0.623,
+      "y": 0.0359,
+      "group": "Otros actores"
+    },
+    {
+      "id": 107,
+      "label": "Francisco Galvan",
+      "x": 0.6828,
+      "y": 0.6592,
+      "group": "Otros actores"
+    },
+    {
+      "id": 108,
+      "label": "Francisco Gascon",
+      "x": 0.4231,
+      "y": 0.9379,
+      "group": "Otros actores"
+    },
+    {
+      "id": 109,
+      "label": "Francisco Gutierrez",
+      "x": 0.4663,
+      "y": 0.0828,
+      "group": "Otros actores"
+    },
+    {
+      "id": 110,
+      "label": "Francisco Jimenez",
+      "x": 0.8925,
+      "y": 0.5542,
+      "group": "Otros actores"
+    },
+    {
+      "id": 111,
+      "label": "Francisco Jurado",
+      "x": 0.7,
+      "y": 0.3602,
+      "group": "Otros actores"
+    },
+    {
+      "id": 112,
+      "label": "Francisco Largache",
+      "x": 0.7588,
+      "y": 0.2806,
+      "group": "Otros actores"
+    },
+    {
+      "id": 113,
+      "label": "Francisco Leos",
+      "x": 0.8984,
+      "y": 0.5041,
+      "group": "Otros actores"
+    },
+    {
+      "id": 114,
+      "label": "Francisco Lopez Gavilan",
+      "x": 0.9078,
+      "y": 0.3567,
+      "group": "Otros actores"
+    },
+    {
+      "id": 115,
+      "label": "Francisco Lopez Lobo",
+      "x": 0.4461,
+      "y": 0.5116,
+      "group": "Otros actores"
+    },
+    {
+      "id": 116,
+      "label": "Francisco Lopez Paramo",
+      "x": 0.8806,
+      "y": 0.7324,
+      "group": "Otros actores"
+    },
+    {
+      "id": 117,
+      "label": "Francisco Maldonado",
+      "x": 0.6734,
+      "y": 0.5166,
+      "group": "Grupo 3: Red Atlántica"
+    },
+    {
+      "id": 118,
+      "label": "Francisco Martin Mar",
+      "x": 0.2128,
+      "y": 0.244,
+      "group": "Otros actores"
+    },
+    {
+      "id": 119,
+      "label": "Francisco Mata",
+      "x": 0.5785,
+      "y": 0.581,
+      "group": "Otros actores"
+    },
+    {
+      "id": 120,
+      "label": "Francisco Medina Reinoso",
+      "x": 0.5416,
+      "y": 0.1939,
+      "group": "Otros actores"
+    },
+    {
+      "id": 121,
+      "label": "Francisco Mejia",
+      "x": 0.1828,
+      "y": 0.4048,
+      "group": "Otros actores"
+    },
+    {
+      "id": 122,
+      "label": "Francisco Mezquita",
+      "x": 0.8209,
+      "y": 0.2599,
+      "group": "Otros actores"
+    },
+    {
+      "id": 123,
+      "label": "Francisco Otero",
+      "x": 0.2729,
+      "y": 0.8116,
+      "group": "Otros actores"
+    },
+    {
+      "id": 124,
+      "label": "Francisco Paez",
+      "x": 0.9137,
+      "y": 0.6505,
+      "group": "Otros actores"
+    },
+    {
+      "id": 125,
+      "label": "Francisco Pulgarin",
+      "x": 0.8472,
+      "y": 0.1852,
+      "group": "Otros actores"
+    },
+    {
+      "id": 126,
+      "label": "Francisco Ramirez Arellano",
+      "x": 0.6137,
+      "y": 0.1076,
+      "group": "Otros actores"
+    },
+    {
+      "id": 127,
+      "label": "Francisco Requena el Mozo",
+      "x": 0.4278,
+      "y": 0.8596,
+      "group": "Otros actores"
+    },
+    {
+      "id": 128,
+      "label": "Francisco Requena el Viejo",
+      "x": 0.4054,
+      "y": 0.838,
+      "group": "Otros actores"
+    },
+    {
+      "id": 129,
+      "label": "Francisco Rodriguez Jordan",
+      "x": 0.4744,
+      "y": 0.3655,
+      "group": "Otros actores"
+    },
+    {
+      "id": 130,
+      "label": "Francisco Rodriguez Tejada",
+      "x": 0.7957,
+      "y": 0.8229,
+      "group": "Otros actores"
+    },
+    {
+      "id": 131,
+      "label": "Francisco Rosales",
+      "x": 0.6116,
+      "y": 0.7709,
+      "group": "Otros actores"
+    },
+    {
+      "id": 132,
+      "label": "Francisco Ruiz",
+      "x": 0.9397,
+      "y": 0.5243,
+      "group": "Otros actores"
+    },
+    {
+      "id": 133,
+      "label": "Francisco Santiago",
+      "x": 0.1688,
+      "y": 0.8364,
+      "group": "Otros actores"
+    },
+    {
+      "id": 134,
+      "label": "Francisco Santos Garcia",
+      "x": 0.0759,
+      "y": 0.4434,
+      "group": "Otros actores"
+    },
+    {
+      "id": 135,
+      "label": "Francisco Santos Salas",
+      "x": 0.6597,
+      "y": 0.9395,
+      "group": "Otros actores"
+    },
+    {
+      "id": 136,
+      "label": "Francisco Solis",
+      "x": 0.0495,
+      "y": 0.3904,
+      "group": "Otros actores"
+    },
+    {
+      "id": 137,
+      "label": "Francisco Toro",
+      "x": 0.2343,
+      "y": 0.3959,
+      "group": "Otros actores"
+    },
+    {
+      "id": 138,
+      "label": "Francisco Torres",
+      "x": 0.2034,
+      "y": 0.5021,
+      "group": "Otros actores"
+    },
+    {
+      "id": 139,
+      "label": "Gabriel Barrera",
+      "x": 0.7902,
+      "y": 0.1298,
+      "group": "Otros actores"
+    },
+    {
+      "id": 140,
+      "label": "Gabriel Hernandez",
+      "x": 0.1906,
+      "y": 0.4381,
+      "group": "Otros actores"
+    },
+    {
+      "id": 141,
+      "label": "Gabriel Ibanez",
+      "x": 0.2847,
+      "y": 0.2855,
+      "group": "Otros actores"
+    },
+    {
+      "id": 142,
+      "label": "Gabriel Pena",
+      "x": 0.459,
+      "y": 0.9021,
+      "group": "Otros actores"
+    },
+    {
+      "id": 143,
+      "label": "Gabriel Perales",
+      "x": 0.6874,
+      "y": 0.6809,
+      "group": "Otros actores"
+    },
+    {
+      "id": 144,
+      "label": "Gabriel Rodriguez",
+      "x": 0.9091,
+      "y": 0.6033,
+      "group": "Otros actores"
+    },
+    {
+      "id": 145,
+      "label": "Gabriel Santillana",
+      "x": 0.4904,
+      "y": 0.7926,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 146,
+      "label": "Garcia Bueno Montes de Oca",
+      "x": 0.35,
+      "y": 0.7237,
+      "group": "Otros actores"
+    },
+    {
+      "id": 147,
+      "label": "Gaspar Agoitia",
+      "x": 0.3866,
+      "y": 0.8355,
+      "group": "Otros actores"
+    },
+    {
+      "id": 148,
+      "label": "Gaspar Calva",
+      "x": 0.5007,
+      "y": 0.9034,
+      "group": "Otros actores"
+    },
+    {
+      "id": 149,
+      "label": "Gaspar Garcia Gandara",
+      "x": 0.6874,
+      "y": 0.08,
+      "group": "Otros actores"
+    },
+    {
+      "id": 150,
+      "label": "Gaspar Gonzalez Marante",
+      "x": 0.1782,
+      "y": 0.5554,
+      "group": "Otros actores"
+    },
+    {
+      "id": 151,
+      "label": "Gaspar Gutierrez",
+      "x": 0.276,
+      "y": 0.5862,
+      "group": "Otros actores"
+    },
+    {
+      "id": 152,
+      "label": "Gaspar Herrera Palomino",
+      "x": 0.1013,
+      "y": 0.5359,
+      "group": "Otros actores"
+    },
+    {
+      "id": 153,
+      "label": "Gaspar Reyes Barbosa",
+      "x": 0.6178,
+      "y": 0.4684,
+      "group": "Otros actores"
+    },
+    {
+      "id": 154,
+      "label": "Gines Herrera Orta",
+      "x": 0.9488,
+      "y": 0.4231,
+      "group": "Otros actores"
+    },
+    {
+      "id": 155,
+      "label": "Gonzalo Gutierrez Gil",
+      "x": 0.2831,
+      "y": 0.1813,
+      "group": "Otros actores"
+    },
+    {
+      "id": 156,
+      "label": "Gonzalo Solorzano",
+      "x": 0.3675,
+      "y": 0.6427,
+      "group": "Otros actores"
+    },
+    {
+      "id": 157,
+      "label": "Gregorio Arias Aranguren",
+      "x": 0.4259,
+      "y": 0.1283,
+      "group": "Otros actores"
+    },
+    {
+      "id": 158,
+      "label": "Heriberto Castaneda",
+      "x": 0.1034,
+      "y": 0.1799,
+      "group": "Otros actores"
+    },
+    {
+      "id": 159,
+      "label": "Ines Galvez",
+      "x": 0.3606,
+      "y": 0.9054,
+      "group": "Otros actores"
+    },
+    {
+      "id": 160,
+      "label": "Jeronimo Aresti",
+      "x": 0.4676,
+      "y": 0.4989,
+      "group": "Otros actores"
+    },
+    {
+      "id": 161,
+      "label": "Jeronimo Calar Irolo",
+      "x": 0.5365,
+      "y": 0.5132,
+      "group": "Grupo 2: Lamadriz-Calar"
+    },
+    {
+      "id": 162,
+      "label": "Jeronimo Hernandez",
+      "x": 0.6075,
+      "y": 0.4294,
+      "group": "Otros actores"
+    },
+    {
+      "id": 163,
+      "label": "Jeronimo Matella",
+      "x": 0.5709,
+      "y": 0.112,
+      "group": "Otros actores"
+    },
+    {
+      "id": 164,
+      "label": "Jorge Montoya",
+      "x": 0.0722,
+      "y": 0.6332,
+      "group": "Otros actores"
+    },
+    {
+      "id": 165,
+      "label": "Jorge Veneciano",
+      "x": 0.1106,
+      "y": 0.7295,
+      "group": "Otros actores"
+    },
+    {
+      "id": 166,
+      "label": "Jose Echagoyan el Viejo",
+      "x": 0.4312,
+      "y": 0.6441,
+      "group": "Otros actores"
+    },
+    {
+      "id": 167,
+      "label": "Jose Farfan",
+      "x": 0.6288,
+      "y": 0.602,
+      "group": "Grupo 3: Red Atlántica"
+    },
+    {
+      "id": 168,
+      "label": "Jose Juarez",
+      "x": 0.1987,
+      "y": 0.1029,
+      "group": "Otros actores"
+    },
+    {
+      "id": 169,
+      "label": "Jose Sarnosa",
+      "x": 0.5205,
+      "y": 0.7738,
+      "group": "Otros actores"
+    },
+    {
+      "id": 170,
+      "label": "Juan Antonio",
+      "x": 0.0442,
+      "y": 0.4323,
+      "group": "Otros actores"
+    },
+    {
+      "id": 171,
+      "label": "Juan Arteaga",
+      "x": 0.5416,
+      "y": 0.2844,
+      "group": "Otros actores"
+    },
+    {
+      "id": 172,
+      "label": "Juan Aza",
+      "x": 0.2034,
+      "y": 0.3755,
+      "group": "Otros actores"
+    },
+    {
+      "id": 173,
+      "label": "Juan Balbiso",
+      "x": 0.705,
+      "y": 0.7324,
+      "group": "Otros actores"
+    },
+    {
+      "id": 174,
+      "label": "Juan Bautista",
+      "x": 0.8415,
+      "y": 0.7315,
+      "group": "Otros actores"
+    },
+    {
+      "id": 175,
+      "label": "Juan Bautista Avila",
+      "x": 0.7512,
+      "y": 0.0686,
+      "group": "Otros actores"
+    },
+    {
+      "id": 176,
+      "label": "Juan Bautista Balbi",
+      "x": 0.9313,
+      "y": 0.4145,
+      "group": "Otros actores"
+    },
+    {
+      "id": 177,
+      "label": "Juan Bautista Benques",
+      "x": 0.8209,
+      "y": 0.4025,
+      "group": "Otros actores"
+    },
+    {
+      "id": 178,
+      "label": "Juan Bautista Magreda",
+      "x": 0.2084,
+      "y": 0.6568,
+      "group": "Otros actores"
+    },
+    {
+      "id": 179,
+      "label": "Juan Bautista Porras",
+      "x": 0.593,
+      "y": 0.0841,
+      "group": "Otros actores"
+    },
+    {
+      "id": 180,
+      "label": "Juan Begil",
+      "x": 0.2194,
+      "y": 0.4068,
+      "group": "Otros actores"
+    },
+    {
+      "id": 181,
+      "label": "Juan Calderon",
+      "x": 0.2937,
+      "y": 0.9005,
+      "group": "Otros actores"
+    },
+    {
+      "id": 182,
+      "label": "Juan Castillete",
+      "x": 0.7306,
+      "y": 0.1399,
+      "group": "Otros actores"
+    },
+    {
+      "id": 183,
+      "label": "Juan Castillo",
+      "x": 0.1821,
+      "y": 0.8182,
+      "group": "Otros actores"
+    },
+    {
+      "id": 184,
+      "label": "Juan Castillo Torres",
+      "x": 0.5249,
+      "y": 0.8552,
+      "group": "Otros actores"
+    },
+    {
+      "id": 185,
+      "label": "Juan Cerezo Salamanca",
+      "x": 0.3902,
+      "y": 0.2703,
+      "group": "Otros actores"
+    },
+    {
+      "id": 186,
+      "label": "Juan Contreras",
+      "x": 0.2603,
+      "y": 0.8962,
+      "group": "Otros actores"
+    },
+    {
+      "id": 187,
+      "label": "Juan Crespo Carrillo",
+      "x": 0.2294,
+      "y": 0.2016,
+      "group": "Otros actores"
+    },
+    {
+      "id": 188,
+      "label": "Juan Dominguez Sequeros",
+      "x": 0.5363,
+      "y": 0.6322,
+      "group": "Otros actores"
+    },
+    {
+      "id": 189,
+      "label": "Juan Eguia",
+      "x": 0.4412,
+      "y": 0.3485,
+      "group": "Otros actores"
+    },
+    {
+      "id": 190,
+      "label": "Juan Elorza",
+      "x": 0.4941,
+      "y": 0.3669,
+      "group": "Otros actores"
+    },
+    {
+      "id": 191,
+      "label": "Juan Espinoza",
+      "x": 0.85,
+      "y": 0.401,
+      "group": "Otros actores"
+    },
+    {
+      "id": 192,
+      "label": "Juan Esteban Real",
+      "x": 0.2185,
+      "y": 0.6788,
+      "group": "Otros actores"
+    },
+    {
+      "id": 193,
+      "label": "Juan Fernandez Jubetero",
+      "x": 0.9401,
+      "y": 0.6192,
+      "group": "Otros actores"
+    },
+    {
+      "id": 194,
+      "label": "Juan Fernandez Reguera",
+      "x": 0.4525,
+      "y": 0.5513,
+      "group": "Otros actores"
+    },
+    {
+      "id": 195,
+      "label": "Juan Fernandez Salazar",
+      "x": 0.6288,
+      "y": 0.8558,
+      "group": "Otros actores"
+    },
+    {
+      "id": 196,
+      "label": "Juan Figueroa",
+      "x": 0.2905,
+      "y": 0.7551,
+      "group": "Otros actores"
+    },
+    {
+      "id": 197,
+      "label": "Juan Fuente",
+      "x": 0.4041,
+      "y": 0.1245,
+      "group": "Otros actores"
+    },
+    {
+      "id": 198,
+      "label": "Juan Gonzalez Rivera",
+      "x": 0.8822,
+      "y": 0.2921,
+      "group": "Otros actores"
+    },
+    {
+      "id": 199,
+      "label": "Juan Gonzalez Saborido",
+      "x": 0.1306,
+      "y": 0.742,
+      "group": "Otros actores"
+    },
+    {
+      "id": 200,
+      "label": "Juan Guevara",
+      "x": 0.5212,
+      "y": 0.7379,
+      "group": "Otros actores"
+    },
+    {
+      "id": 201,
+      "label": "Juan Iciar",
+      "x": 0.4433,
+      "y": 0.1802,
+      "group": "Otros actores"
+    },
+    {
+      "id": 202,
+      "label": "Juan Iriarte",
+      "x": 0.3137,
+      "y": 0.8986,
+      "group": "Otros actores"
+    },
+    {
+      "id": 203,
+      "label": "Juan Lapuente",
+      "x": 0.2687,
+      "y": 0.3917,
+      "group": "Otros actores"
+    },
+    {
+      "id": 204,
+      "label": "Juan Lopez Borricon",
+      "x": 0.9016,
+      "y": 0.664,
+      "group": "Otros actores"
+    },
+    {
+      "id": 205,
+      "label": "Juan Loredo",
+      "x": 0.4306,
+      "y": 0.3716,
+      "group": "Otros actores"
+    },
+    {
+      "id": 206,
+      "label": "Juan Luzon",
+      "x": 0.8481,
+      "y": 0.6389,
+      "group": "Otros actores"
+    },
+    {
+      "id": 207,
+      "label": "Juan Manzo",
+      "x": 0.8603,
+      "y": 0.7256,
+      "group": "Otros actores"
+    },
+    {
+      "id": 208,
+      "label": "Juan Martinez Plaza",
+      "x": 0.5073,
+      "y": 0.0359,
+      "group": "Otros actores"
+    },
+    {
+      "id": 209,
+      "label": "Juan Masaya",
+      "x": 0.8526,
+      "y": 0.5869,
+      "group": "Otros actores"
+    },
+    {
+      "id": 210,
+      "label": "Juan Melendez",
+      "x": 0.3066,
+      "y": 0.3297,
+      "group": "Otros actores"
+    },
+    {
+      "id": 211,
+      "label": "Juan Moreno",
+      "x": 0.4952,
+      "y": 0.7181,
+      "group": "Otros actores"
+    },
+    {
+      "id": 212,
+      "label": "Juan Ortega",
+      "x": 0.5943,
+      "y": 0.3293,
+      "group": "Otros actores"
+    },
+    {
+      "id": 213,
+      "label": "Juan Pastrana",
+      "x": 0.1566,
+      "y": 0.6669,
+      "group": "Otros actores"
+    },
+    {
+      "id": 214,
+      "label": "Juan Pedro Yssa",
+      "x": 0.169,
+      "y": 0.5797,
+      "group": "Otros actores"
+    },
+    {
+      "id": 215,
+      "label": "Juan Pena Arrieta",
+      "x": 0.1878,
+      "y": 0.1626,
+      "group": "Otros actores"
+    },
+    {
+      "id": 216,
+      "label": "Juan Perez Basurto",
+      "x": 0.3319,
+      "y": 0.3278,
+      "group": "Otros actores"
+    },
+    {
+      "id": 217,
+      "label": "Juan Pretel Cobos",
+      "x": 0.4562,
+      "y": 0.2368,
+      "group": "Otros actores"
+    },
+    {
+      "id": 218,
+      "label": "Juan Puerto",
+      "x": 0.1976,
+      "y": 0.7426,
+      "group": "Otros actores"
+    },
+    {
+      "id": 219,
+      "label": "Juan Rincon",
+      "x": 0.7234,
+      "y": 0.3095,
+      "group": "Otros actores"
+    },
+    {
+      "id": 220,
+      "label": "Juan Rojas",
+      "x": 0.5387,
+      "y": 0.1009,
+      "group": "Otros actores"
+    },
+    {
+      "id": 221,
+      "label": "Juan Rueda Tejedo",
+      "x": 0.0704,
+      "y": 0.322,
+      "group": "Otros actores"
+    },
+    {
+      "id": 222,
+      "label": "Juan Ruz",
+      "x": 0.9563,
+      "y": 0.5507,
+      "group": "Otros actores"
+    },
+    {
+      "id": 223,
+      "label": "Juan Sanchez Rivero",
+      "x": 0.6459,
+      "y": 0.8788,
+      "group": "Otros actores"
+    },
+    {
+      "id": 224,
+      "label": "Juan Simon Garcia",
+      "x": 0.5703,
+      "y": 0.0386,
+      "group": "Otros actores"
+    },
+    {
+      "id": 225,
+      "label": "Juan Sotelo Betances",
+      "x": 0.9613,
+      "y": 0.4694,
+      "group": "Otros actores"
+    },
+    {
+      "id": 226,
+      "label": "Juan Teran",
+      "x": 0.4269,
+      "y": 0.4593,
+      "group": "Grupo 2: Lamadriz-Calar"
+    },
+    {
+      "id": 227,
+      "label": "Juan Unzueta",
+      "x": 0.7763,
+      "y": 0.2189,
+      "group": "Otros actores"
+    },
+    {
+      "id": 228,
+      "label": "Juan Valdez",
+      "x": 0.7454,
+      "y": 0.6002,
+      "group": "Otros actores"
+    },
+    {
+      "id": 229,
+      "label": "Juan Vargas Vega",
+      "x": 0.4143,
+      "y": 0.7131,
+      "group": "Otros actores"
+    },
+    {
+      "id": 230,
+      "label": "Juan Villacastin",
+      "x": 0.7371,
+      "y": 0.2175,
+      "group": "Otros actores"
+    },
+    {
+      "id": 231,
+      "label": "Juan Villavicencio",
+      "x": 0.1634,
+      "y": 0.1067,
+      "group": "Otros actores"
+    },
+    {
+      "id": 232,
+      "label": "Juan Zavala",
+      "x": 0.4917,
+      "y": 0.9491,
+      "group": "Otros actores"
+    },
+    {
+      "id": 233,
+      "label": "Julian Gascon",
+      "x": 0.4221,
+      "y": 0.9005,
+      "group": "Otros actores"
+    },
+    {
+      "id": 234,
+      "label": "Lazaro Leal",
+      "x": 0.2134,
+      "y": 0.4607,
+      "group": "Otros actores"
+    },
+    {
+      "id": 235,
+      "label": "Lorenzo Aldana",
+      "x": 0.2174,
+      "y": 0.4834,
+      "group": "Otros actores"
+    },
+    {
+      "id": 236,
+      "label": "Lorenzo Alonso",
+      "x": 0.3741,
+      "y": 0.3834,
+      "group": "Otros actores"
+    },
+    {
+      "id": 237,
+      "label": "Lorenzo Espejares",
+      "x": 0.4184,
+      "y": 0.0503,
+      "group": "Otros actores"
+    },
+    {
+      "id": 238,
+      "label": "Lorenzo Hevia",
+      "x": 0.5934,
+      "y": 0.4921,
+      "group": "Otros actores"
+    },
+    {
+      "id": 239,
+      "label": "Lorenzo Pajares",
+      "x": 0.3906,
+      "y": 0.0474,
+      "group": "Otros actores"
+    },
+    {
+      "id": 240,
+      "label": "Luis Baeza",
+      "x": 0.1259,
+      "y": 0.6688,
+      "group": "Otros actores"
+    },
+    {
+      "id": 241,
+      "label": "Luis Hernandez Escudero",
+      "x": 0.8544,
+      "y": 0.7799,
+      "group": "Otros actores"
+    },
+    {
+      "id": 242,
+      "label": "Luis Sanchez Vergara",
+      "x": 0.5109,
+      "y": 0.0966,
+      "group": "Otros actores"
+    },
+    {
+      "id": 243,
+      "label": "Luis Santacruz",
+      "x": 0.8077,
+      "y": 0.4914,
+      "group": "Otros actores"
+    },
+    {
+      "id": 244,
+      "label": "Luis Torres",
+      "x": 0.7881,
+      "y": 0.2854,
+      "group": "Otros actores"
+    },
+    {
+      "id": 245,
+      "label": "Luis Valdez",
+      "x": 0.5593,
+      "y": 0.4014,
+      "group": "Otros actores"
+    },
+    {
+      "id": 246,
+      "label": "Manuel Alvarez",
+      "x": 0.6729,
+      "y": 0.2668,
+      "group": "Otros actores"
+    },
+    {
+      "id": 247,
+      "label": "Manuel Pinto Correa",
+      "x": 0.3406,
+      "y": 0.2285,
+      "group": "Otros actores"
+    },
+    {
+      "id": 248,
+      "label": "Manuel Rodriguez Chavez",
+      "x": 0.3606,
+      "y": 0.1587,
+      "group": "Otros actores"
+    },
+    {
+      "id": 249,
+      "label": "Manuel Rodriguez Matamoros",
+      "x": 0.1897,
+      "y": 0.7016,
+      "group": "Otros actores"
+    },
+    {
+      "id": 250,
+      "label": "Manuel Villanueva",
+      "x": 0.3697,
+      "y": 0.851,
+      "group": "Otros actores"
+    },
+    {
+      "id": 251,
+      "label": "Marcial Arnesto",
+      "x": 0.0924,
+      "y": 0.6607,
+      "group": "Otros actores"
+    },
+    {
+      "id": 252,
+      "label": "Marcos Hernandez",
+      "x": 0.2779,
+      "y": 0.889,
+      "group": "Otros actores"
+    },
+    {
+      "id": 253,
+      "label": "Martin Azpurua",
+      "x": 0.1696,
+      "y": 0.5347,
+      "group": "Otros actores"
+    },
+    {
+      "id": 254,
+      "label": "Martin Azua",
+      "x": 0.4498,
+      "y": 0.6399,
+      "group": "Otros actores"
+    },
+    {
+      "id": 255,
+      "label": "Martin Cestona",
+      "x": 0.2915,
+      "y": 0.6202,
+      "group": "Otros actores"
+    },
+    {
+      "id": 256,
+      "label": "Martin Diaz Cumplido",
+      "x": 0.5571,
+      "y": 0.8883,
+      "group": "Otros actores"
+    },
+    {
+      "id": 257,
+      "label": "Martin Enriquez",
+      "x": 0.8079,
+      "y": 0.7508,
+      "group": "Otros actores"
+    },
+    {
+      "id": 258,
+      "label": "Martin Ezquerra",
+      "x": 0.3249,
+      "y": 0.5557,
+      "group": "Otros actores"
+    },
+    {
+      "id": 259,
+      "label": "Martin Gil",
+      "x": 0.0408,
+      "y": 0.5085,
+      "group": "Otros actores"
+    },
+    {
+      "id": 260,
+      "label": "Martin Perez Dudagoitia",
+      "x": 0.5363,
+      "y": 0.2334,
+      "group": "Otros actores"
+    },
+    {
+      "id": 261,
+      "label": "Martin Ruiz Zavala",
+      "x": 0.4026,
+      "y": 0.651,
+      "group": "Otros actores"
+    },
+    {
+      "id": 262,
+      "label": "Martin Sanchez Vera",
+      "x": 0.4566,
+      "y": 0.4193,
+      "group": "Otros actores"
+    },
+    {
+      "id": 263,
+      "label": "Martin Zarobe",
+      "x": 0.2387,
+      "y": 0.3779,
+      "group": "Otros actores"
+    },
+    {
+      "id": 264,
+      "label": "Mateo Alegria Antonana",
+      "x": 0.2297,
+      "y": 0.5956,
+      "group": "Otros actores"
+    },
+    {
+      "id": 265,
+      "label": "Mateo Reyes",
+      "x": 0.1718,
+      "y": 0.6847,
+      "group": "Otros actores"
+    },
+    {
+      "id": 266,
+      "label": "Matias Arguelles",
+      "x": 0.3675,
+      "y": 0.3531,
+      "group": "Otros actores"
+    },
+    {
+      "id": 267,
+      "label": "Matias Castillo",
+      "x": 0.8097,
+      "y": 0.1544,
+      "group": "Otros actores"
+    },
+    {
+      "id": 268,
+      "label": "Matias Herrera",
+      "x": 0.5822,
+      "y": 0.8991,
+      "group": "Otros actores"
+    },
+    {
+      "id": 269,
+      "label": "Matias Pardo",
+      "x": 0.3926,
+      "y": 0.7469,
+      "group": "Otros actores"
+    },
+    {
+      "id": 270,
+      "label": "Melchor Cuellar",
+      "x": 0.7459,
+      "y": 0.691,
+      "group": "Otros actores"
+    },
+    {
+      "id": 271,
+      "label": "Melchor Mendoza",
+      "x": 0.4474,
+      "y": 0.4458,
+      "group": "Otros actores"
+    },
+    {
+      "id": 272,
+      "label": "Melchor Reyes",
+      "x": 0.3065,
+      "y": 0.2137,
+      "group": "Otros actores"
+    },
+    {
+      "id": 273,
+      "label": "Miguel Gonzalez Farias",
+      "x": 0.6644,
+      "y": 0.794,
+      "group": "Otros actores"
+    },
+    {
+      "id": 274,
+      "label": "Miguel Gutierrez Caballero",
+      "x": 0.1953,
+      "y": 0.2474,
+      "group": "Otros actores"
+    },
+    {
+      "id": 275,
+      "label": "Miguel Oviedo",
+      "x": 0.1471,
+      "y": 0.6234,
+      "group": "Otros actores"
+    },
+    {
+      "id": 276,
+      "label": "Miguel Ruiz",
+      "x": 0.4675,
+      "y": 0.8759,
+      "group": "Otros actores"
+    },
+    {
+      "id": 277,
+      "label": "Miguel Serrano",
+      "x": 0.7317,
+      "y": 0.0858,
+      "group": "Otros actores"
+    },
+    {
+      "id": 278,
+      "label": "Pascual Rada",
+      "x": 0.2194,
+      "y": 0.559,
+      "group": "Otros actores"
+    },
+    {
+      "id": 279,
+      "label": "Pedro Adriancen",
+      "x": 0.3349,
+      "y": 0.8319,
+      "group": "Otros actores"
+    },
+    {
+      "id": 280,
+      "label": "Pedro Arizmendi Gogorron",
+      "x": 0.4869,
+      "y": 0.8712,
+      "group": "Otros actores"
+    },
+    {
+      "id": 281,
+      "label": "Pedro Balbi Valle",
+      "x": 0.9471,
+      "y": 0.3732,
+      "group": "Otros actores"
+    },
+    {
+      "id": 282,
+      "label": "Pedro Camacho Bravo",
+      "x": 0.524,
+      "y": 0.4206,
+      "group": "Otros actores"
+    },
+    {
+      "id": 283,
+      "label": "Pedro Carmona Tamariz",
+      "x": 0.1524,
+      "y": 0.4227,
+      "group": "Otros actores"
+    },
+    {
+      "id": 284,
+      "label": "Pedro Diez Campo",
+      "x": 0.4504,
+      "y": 0.6631,
+      "group": "Grupo 1: Santillana"
+    },
+    {
+      "id": 285,
+      "label": "Pedro Escobar",
+      "x": 0.5092,
+      "y": 0.6124,
+      "group": "Grupo 2: Lamadriz-Calar"
+    },
+    {
+      "id": 286,
+      "label": "Pedro Espinoza Monteros",
+      "x": 0.6103,
+      "y": 0.8071,
+      "group": "Otros actores"
+    },
+    {
+      "id": 287,
+      "label": "Pedro Esquivel Albornoz",
+      "x": 0.4034,
+      "y": 0.6262,
+      "group": "Otros actores"
+    },
+    {
+      "id": 288,
+      "label": "Pedro Gomez Amaya",
+      "x": 0.5753,
+      "y": 0.9448,
+      "group": "Otros actores"
+    },
+    {
+      "id": 289,
+      "label": "Pedro Gonzalez",
+      "x": 0.8133,
+      "y": 0.8179,
+      "group": "Otros actores"
+    },
+    {
+      "id": 290,
+      "label": "Pedro Lamadriz",
+      "x": 0.3258,
+      "y": 0.4845,
+      "group": "Grupo 2: Lamadriz-Calar"
+    },
+    {
+      "id": 291,
+      "label": "Pedro Lopez Borricon",
+      "x": 0.1074,
+      "y": 0.2463,
+      "group": "Otros actores"
+    },
+    {
+      "id": 292,
+      "label": "Pedro Mero",
+      "x": 0.1869,
+      "y": 0.4713,
+      "group": "Otros actores"
+    },
+    {
+      "id": 293,
+      "label": "Pedro Nieto",
+      "x": 0.2138,
+      "y": 0.4309,
+      "group": "Otros actores"
+    },
+    {
+      "id": 294,
+      "label": "Pedro Olano",
+      "x": 0.5803,
+      "y": 0.2093,
+      "group": "Otros actores"
+    },
+    {
+      "id": 295,
+      "label": "Pedro Ontiveros",
+      "x": 0.5439,
+      "y": 0.0317,
+      "group": "Otros actores"
+    },
+    {
+      "id": 296,
+      "label": "Pedro Pedroza",
+      "x": 0.4722,
+      "y": 0.9476,
+      "group": "Otros actores"
+    },
+    {
+      "id": 297,
+      "label": "Pedro Reguera",
+      "x": 0.5694,
+      "y": 0.6216,
+      "group": "Otros actores"
+    },
+    {
+      "id": 298,
+      "label": "Pedro Rueda",
+      "x": 0.2612,
+      "y": 0.191,
+      "group": "Otros actores"
+    },
+    {
+      "id": 299,
+      "label": "Pedro Salazar",
+      "x": 0.3169,
+      "y": 0.6052,
+      "group": "Otros actores"
+    },
+    {
+      "id": 300,
+      "label": "Pedro Salgado",
+      "x": 0.716,
+      "y": 0.1103,
+      "group": "Otros actores"
+    },
+    {
+      "id": 301,
+      "label": "Pedro Sebastian el Viejo",
+      "x": 0.2072,
+      "y": 0.3239,
+      "group": "Otros actores"
+    },
+    {
+      "id": 302,
+      "label": "Pedro Tirado",
+      "x": 0.9322,
+      "y": 0.643,
+      "group": "Otros actores"
+    },
+    {
+      "id": 303,
+      "label": "Pedro Vallejo",
+      "x": 0.1988,
+      "y": 0.5811,
+      "group": "Otros actores"
+    },
+    {
+      "id": 304,
+      "label": "Pedro Vallejo Salinas",
+      "x": 0.2131,
+      "y": 0.6096,
+      "group": "Otros actores"
+    },
+    {
+      "id": 305,
+      "label": "Pedro Velasco",
+      "x": 0.9022,
+      "y": 0.7208,
+      "group": "Otros actores"
+    },
+    {
+      "id": 306,
+      "label": "Rafael Gonzalez",
+      "x": 0.1245,
+      "y": 0.8166,
+      "group": "Otros actores"
+    },
+    {
+      "id": 307,
+      "label": "Rodrigo Alonso",
+      "x": 0.8193,
+      "y": 0.1876,
+      "group": "Otros actores"
+    },
+    {
+      "id": 308,
+      "label": "Rodrigo Aza",
+      "x": 0.3122,
+      "y": 0.5715,
+      "group": "Otros actores"
+    },
+    {
+      "id": 309,
+      "label": "Rodrigo Fernandez Juraldo",
+      "x": 0.4476,
+      "y": 0.6087,
+      "group": "Otros actores"
+    },
+    {
+      "id": 310,
+      "label": "Rodrigo Ruiz",
+      "x": 0.4659,
+      "y": 0.1337,
+      "group": "Otros actores"
+    },
+    {
+      "id": 311,
+      "label": "Santiago Iriarte",
+      "x": 0.3521,
+      "y": 0.8662,
+      "group": "Otros actores"
+    },
+    {
+      "id": 312,
+      "label": "Santiago Sombrerero",
+      "x": 0.9212,
+      "y": 0.2982,
+      "group": "Otros actores"
+    },
+    {
+      "id": 313,
+      "label": "Santos Perez Basterolaza",
+      "x": 0.1191,
+      "y": 0.5985,
+      "group": "Otros actores"
+    },
+    {
+      "id": 314,
+      "label": "Sebastian Castro",
+      "x": 0.7008,
+      "y": 0.1544,
+      "group": "Otros actores"
+    },
+    {
+      "id": 315,
+      "label": "Sebastian Enriquez",
+      "x": 0.2353,
+      "y": 0.1197,
+      "group": "Otros actores"
+    },
+    {
+      "id": 316,
+      "label": "Sebastian Garcia Carranco",
+      "x": 0.8712,
+      "y": 0.2155,
+      "group": "Otros actores"
+    },
+    {
+      "id": 317,
+      "label": "Sebastian Gomez Cordero",
+      "x": 0.9625,
+      "y": 0.5176,
+      "group": "Otros actores"
+    },
+    {
+      "id": 318,
+      "label": "Sebastian Oyarzabal",
+      "x": 0.3895,
+      "y": 0.6634,
+      "group": "Otros actores"
+    },
+    {
+      "id": 319,
+      "label": "Simon Enriquez Baez",
+      "x": 0.571,
+      "y": 0.6599,
+      "group": "Grupo 3: Red Atlántica"
+    },
+    {
+      "id": 320,
+      "label": "Simon Estebenes",
+      "x": 0.5396,
+      "y": 0.92,
+      "group": "Otros actores"
+    },
+    {
+      "id": 321,
+      "label": "Simon Garcia Becerril",
+      "x": 0.4434,
+      "y": 0.401,
+      "group": "Otros actores"
+    },
+    {
+      "id": 322,
+      "label": "Simon Luis",
+      "x": 0.6025,
+      "y": 0.8952,
+      "group": "Otros actores"
+    },
+    {
+      "id": 323,
+      "label": "Simon Rodriguez",
+      "x": 0.4509,
+      "y": 0.4718,
+      "group": "Otros actores"
+    },
+    {
+      "id": 324,
+      "label": "Simon Villavicencio",
+      "x": 0.1618,
+      "y": 0.1734,
+      "group": "Otros actores"
+    },
+    {
+      "id": 325,
+      "label": "Toribio Fernandez Celis",
+      "x": 0.5947,
+      "y": 0.7026,
+      "group": "Otros actores"
+    }
+  ],
+  "edges": [
+    {
+      "source": 143,
+      "target": 319,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 32,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 97,
+      "target": 319,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 100,
+      "target": 319,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 210,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 200,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 126,
+      "target": 5,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 46,
+      "target": 146,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 83,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 229,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 316,
+      "target": 316,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 97,
+      "target": 257,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 38,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 226,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 211,
+      "target": 211,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 271,
+      "target": 323,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 82,
+      "target": 321,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 38,
+      "target": 38,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 238,
+      "target": 161,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 134,
+      "target": 134,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 269,
+      "target": 229,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 19,
+      "target": 19,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 311,
+      "target": 311,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 65,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 250,
+      "target": 103,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 298,
+      "target": 141,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 165,
+      "target": 18,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 268,
+      "target": 23,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 118,
+      "target": 274,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 176,
+      "target": 281,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 177,
+      "target": 177,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 105,
+      "target": 105,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 283,
+      "target": 283,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 106,
+      "target": 90,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 86,
+      "target": 86,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 162,
+      "target": 212,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 188,
+      "target": 57,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 285,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 94,
+      "target": 289,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 172,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 158,
+      "target": 291,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 233,
+      "target": 14,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 33,
+      "target": 113,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 316,
+      "target": 75,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 100,
+      "target": 146,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 288,
+      "target": 104,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 230,
+      "target": 230,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 46,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 115,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 55,
+      "target": 297,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 70,
+      "target": 57,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 115,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 282,
+      "target": 115,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 189,
+      "target": 189,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 167,
+      "target": 117,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 269,
+      "target": 39,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 181,
+      "target": 279,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 26,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 93,
+      "target": 291,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 150,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 242,
+      "target": 95,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 268,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 315,
+      "target": 73,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 305,
+      "target": 116,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 236,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 63,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 303,
+      "target": 52,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 172,
+      "target": 15,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 234,
+      "target": 234,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 287,
+      "target": 84,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 79,
+      "target": 167,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 11,
+      "target": 61,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 252,
+      "target": 186,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 140,
+      "target": 290,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 99,
+      "target": 279,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 319,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 260,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 168,
+      "target": 168,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 139,
+      "target": 139,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 141,
+      "target": 141,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 196,
+      "target": 84,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 320,
+      "target": 145,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 276,
+      "target": 103,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 227,
+      "target": 267,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 307,
+      "target": 307,
+      "weight": 1,
+      "self_loop": true
+    },
+    {
+      "source": 28,
+      "target": 225,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 277,
+      "target": 175,
+      "weight": 1,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 271,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 160,
+      "target": 57,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 278,
+      "target": 192,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 286,
+      "target": 145,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 280,
+      "target": 232,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 311,
+      "target": 202,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 100,
+      "target": 145,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 60,
+      "target": 85,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 265,
+      "target": 178,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 189,
+      "target": 161,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 301,
+      "target": 301,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 16,
+      "target": 16,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 121,
+      "target": 290,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 4,
+      "target": 4,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 48,
+      "target": 48,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 25,
+      "target": 25,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 125,
+      "target": 101,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 237,
+      "target": 197,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 99,
+      "target": 71,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 325,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 191,
+      "target": 58,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 203,
+      "target": 290,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 272,
+      "target": 272,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 55,
+      "target": 270,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 216,
+      "target": 216,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 147,
+      "target": 146,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 309,
+      "target": 146,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 160,
+      "target": 290,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 54,
+      "target": 130,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 14,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 22,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 276,
+      "target": 104,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 150,
+      "target": 214,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 46,
+      "target": 46,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 65,
+      "target": 53,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 37,
+      "target": 155,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 14,
+      "target": 296,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 223,
+      "target": 27,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 10,
+      "target": 224,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 254,
+      "target": 145,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 72,
+      "target": 72,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 199,
+      "target": 199,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 28,
+      "target": 154,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 244,
+      "target": 244,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 254,
+      "target": 325,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 39,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 242,
+      "target": 208,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 34,
+      "target": 34,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 134,
+      "target": 136,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 103,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 277,
+      "target": 277,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 152,
+      "target": 152,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 52,
+      "target": 146,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 9,
+      "target": 32,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 119,
+      "target": 319,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 306,
+      "target": 199,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 147,
+      "target": 145,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 195,
+      "target": 35,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 309,
+      "target": 290,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 20,
+      "target": 270,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 219,
+      "target": 219,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 77,
+      "target": 77,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 225,
+      "target": 225,
+      "weight": 2,
+      "self_loop": true
+    },
+    {
+      "source": 131,
+      "target": 286,
+      "weight": 2,
+      "self_loop": false
+    },
+    {
+      "source": 119,
+      "target": 57,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 322,
+      "target": 135,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 215,
+      "target": 215,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 107,
+      "target": 319,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 142,
+      "target": 142,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 114,
+      "target": 312,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 271,
+      "target": 161,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 69,
+      "target": 290,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 153,
+      "target": 161,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 195,
+      "target": 145,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 251,
+      "target": 251,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 213,
+      "target": 178,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 264,
+      "target": 290,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 165,
+      "target": 51,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 126,
+      "target": 2,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 109,
+      "target": 109,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 222,
+      "target": 40,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 309,
+      "target": 161,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 292,
+      "target": 290,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 167,
+      "target": 228,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 45,
+      "target": 45,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 207,
+      "target": 241,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 171,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 194,
+      "target": 290,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 123,
+      "target": 146,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 129,
+      "target": 161,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 146,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 254,
+      "target": 290,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 3,
+      "target": 325,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 126,
+      "target": 120,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 127,
+      "target": 128,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 14,
+      "target": 14,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 188,
+      "target": 161,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 248,
+      "target": 248,
+      "weight": 3,
+      "self_loop": true
+    },
+    {
+      "source": 242,
+      "target": 76,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 121,
+      "target": 49,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 29,
+      "target": 145,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 128,
+      "target": 22,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 301,
+      "target": 56,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 47,
+      "target": 14,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 170,
+      "target": 91,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 86,
+      "target": 274,
+      "weight": 3,
+      "self_loop": false
+    },
+    {
+      "source": 287,
+      "target": 178,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 127,
+      "target": 145,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 223,
+      "target": 223,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 144,
+      "target": 193,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 212,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 31,
+      "target": 31,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 94,
+      "target": 325,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 100,
+      "target": 161,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 319,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 243,
+      "target": 117,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 8,
+      "target": 8,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 278,
+      "target": 290,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 309,
+      "target": 309,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 211,
+      "target": 146,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 279,
+      "target": 145,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 148,
+      "target": 145,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 179,
+      "target": 179,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 207,
+      "target": 207,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 137,
+      "target": 290,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 264,
+      "target": 192,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 243,
+      "target": 243,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 24,
+      "target": 290,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 89,
+      "target": 89,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 314,
+      "target": 314,
+      "weight": 4,
+      "self_loop": true
+    },
+    {
+      "source": 183,
+      "target": 17,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 321,
+      "target": 290,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 311,
+      "target": 103,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 243,
+      "target": 33,
+      "weight": 4,
+      "self_loop": false
+    },
+    {
+      "source": 14,
+      "target": 145,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 20,
+      "target": 209,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 235,
+      "target": 290,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 249,
+      "target": 178,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 128,
+      "target": 146,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 150,
+      "target": 178,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 196,
+      "target": 103,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 218,
+      "target": 240,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 164,
+      "target": 164,
+      "weight": 5,
+      "self_loop": true
+    },
+    {
+      "source": 33,
+      "target": 58,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 145,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 211,
+      "target": 325,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 268,
+      "target": 268,
+      "weight": 5,
+      "self_loop": true
+    },
+    {
+      "source": 55,
+      "target": 325,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 161,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 223,
+      "target": 145,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 55,
+      "target": 22,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 151,
+      "target": 290,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 266,
+      "target": 266,
+      "weight": 5,
+      "self_loop": true
+    },
+    {
+      "source": 313,
+      "target": 240,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 29,
+      "target": 29,
+      "weight": 5,
+      "self_loop": true
+    },
+    {
+      "source": 64,
+      "target": 64,
+      "weight": 5,
+      "self_loop": true
+    },
+    {
+      "source": 103,
+      "target": 32,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 285,
+      "target": 145,
+      "weight": 5,
+      "self_loop": false
+    },
+    {
+      "source": 245,
+      "target": 161,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 69,
+      "target": 192,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 129,
+      "target": 120,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 110,
+      "target": 110,
+      "weight": 6,
+      "self_loop": true
+    },
+    {
+      "source": 119,
+      "target": 161,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 174,
+      "target": 270,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 305,
+      "target": 204,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 87,
+      "target": 209,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 319,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 190,
+      "weight": 6,
+      "self_loop": true
+    },
+    {
+      "source": 156,
+      "target": 299,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 309,
+      "target": 325,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 201,
+      "target": 310,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 86,
+      "target": 290,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 314,
+      "target": 182,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 276,
+      "target": 276,
+      "weight": 6,
+      "self_loop": true
+    },
+    {
+      "source": 36,
+      "target": 36,
+      "weight": 6,
+      "self_loop": true
+    },
+    {
+      "source": 184,
+      "target": 145,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 52,
+      "target": 59,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 305,
+      "target": 13,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 279,
+      "target": 146,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 118,
+      "target": 86,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 252,
+      "target": 279,
+      "weight": 6,
+      "self_loop": false
+    },
+    {
+      "source": 173,
+      "target": 325,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 20,
+      "target": 161,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 162,
+      "target": 32,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 133,
+      "target": 183,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 142,
+      "target": 22,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 137,
+      "target": 137,
+      "weight": 7,
+      "self_loop": true
+    },
+    {
+      "source": 255,
+      "target": 290,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 159,
+      "target": 128,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 68,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 285,
+      "target": 161,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 94,
+      "target": 270,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 294,
+      "target": 260,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 20,
+      "target": 20,
+      "weight": 7,
+      "self_loop": true
+    },
+    {
+      "source": 78,
+      "target": 94,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 194,
+      "target": 194,
+      "weight": 7,
+      "self_loop": true
+    },
+    {
+      "source": 112,
+      "target": 112,
+      "weight": 7,
+      "self_loop": true
+    },
+    {
+      "source": 35,
+      "target": 92,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 314,
+      "target": 2,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 205,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 65,
+      "target": 65,
+      "weight": 7,
+      "self_loop": true
+    },
+    {
+      "source": 253,
+      "target": 313,
+      "weight": 7,
+      "self_loop": false
+    },
+    {
+      "source": 271,
+      "target": 290,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 211,
+      "target": 319,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 103,
+      "target": 14,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 98,
+      "target": 98,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 285,
+      "target": 57,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 275,
+      "target": 52,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 161,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 279,
+      "target": 279,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 117,
+      "target": 161,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 156,
+      "target": 255,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 211,
+      "target": 285,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 26,
+      "target": 26,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 247,
+      "target": 247,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 131,
+      "target": 131,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 44,
+      "target": 44,
+      "weight": 8,
+      "self_loop": true
+    },
+    {
+      "source": 52,
+      "target": 290,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 318,
+      "target": 145,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 206,
+      "target": 209,
+      "weight": 8,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 66,
+      "weight": 9,
+      "self_loop": true
+    },
+    {
+      "source": 68,
+      "target": 290,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 121,
+      "target": 121,
+      "weight": 9,
+      "self_loop": true
+    },
+    {
+      "source": 199,
+      "target": 51,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 153,
+      "target": 153,
+      "weight": 9,
+      "self_loop": true
+    },
+    {
+      "source": 108,
+      "target": 14,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 157,
+      "target": 201,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 301,
+      "target": 180,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 41,
+      "target": 1,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 39,
+      "target": 290,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 263,
+      "target": 290,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 149,
+      "target": 96,
+      "weight": 9,
+      "self_loop": false
+    },
+    {
+      "source": 300,
+      "target": 300,
+      "weight": 9,
+      "self_loop": true
+    },
+    {
+      "source": 80,
+      "target": 145,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 262,
+      "target": 161,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 54,
+      "target": 325,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 35,
+      "target": 35,
+      "weight": 10,
+      "self_loop": true
+    },
+    {
+      "source": 236,
+      "target": 290,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 129,
+      "target": 290,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 132,
+      "target": 317,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 306,
+      "target": 306,
+      "weight": 10,
+      "self_loop": true
+    },
+    {
+      "source": 149,
+      "target": 149,
+      "weight": 10,
+      "self_loop": true
+    },
+    {
+      "source": 9,
+      "target": 246,
+      "weight": 10,
+      "self_loop": false
+    },
+    {
+      "source": 289,
+      "target": 289,
+      "weight": 11,
+      "self_loop": true
+    },
+    {
+      "source": 298,
+      "target": 43,
+      "weight": 11,
+      "self_loop": false
+    },
+    {
+      "source": 262,
+      "target": 67,
+      "weight": 11,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 22,
+      "weight": 11,
+      "self_loop": false
+    },
+    {
+      "source": 239,
+      "target": 197,
+      "weight": 11,
+      "self_loop": false
+    },
+    {
+      "source": 287,
+      "target": 287,
+      "weight": 12,
+      "self_loop": true
+    },
+    {
+      "source": 47,
+      "target": 47,
+      "weight": 12,
+      "self_loop": true
+    },
+    {
+      "source": 30,
+      "target": 161,
+      "weight": 12,
+      "self_loop": false
+    },
+    {
+      "source": 218,
+      "target": 146,
+      "weight": 12,
+      "self_loop": false
+    },
+    {
+      "source": 262,
+      "target": 290,
+      "weight": 12,
+      "self_loop": false
+    },
+    {
+      "source": 293,
+      "target": 290,
+      "weight": 12,
+      "self_loop": false
+    },
+    {
+      "source": 258,
+      "target": 290,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 167,
+      "target": 319,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 201,
+      "target": 201,
+      "weight": 13,
+      "self_loop": true
+    },
+    {
+      "source": 308,
+      "target": 290,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 81,
+      "target": 290,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 266,
+      "target": 290,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 169,
+      "target": 145,
+      "weight": 13,
+      "self_loop": false
+    },
+    {
+      "source": 162,
+      "target": 111,
+      "weight": 14,
+      "self_loop": false
+    },
+    {
+      "source": 180,
+      "target": 290,
+      "weight": 14,
+      "self_loop": false
+    },
+    {
+      "source": 287,
+      "target": 161,
+      "weight": 14,
+      "self_loop": false
+    },
+    {
+      "source": 62,
+      "target": 62,
+      "weight": 14,
+      "self_loop": true
+    },
+    {
+      "source": 79,
+      "target": 79,
+      "weight": 14,
+      "self_loop": true
+    },
+    {
+      "source": 148,
+      "target": 148,
+      "weight": 14,
+      "self_loop": true
+    },
+    {
+      "source": 194,
+      "target": 297,
+      "weight": 14,
+      "self_loop": false
+    },
+    {
+      "source": 118,
+      "target": 187,
+      "weight": 14,
+      "self_loop": false
+    },
+    {
+      "source": 33,
+      "target": 33,
+      "weight": 14,
+      "self_loop": true
+    },
+    {
+      "source": 302,
+      "target": 124,
+      "weight": 15,
+      "self_loop": false
+    },
+    {
+      "source": 287,
+      "target": 319,
+      "weight": 16,
+      "self_loop": false
+    },
+    {
+      "source": 276,
+      "target": 145,
+      "weight": 16,
+      "self_loop": false
+    },
+    {
+      "source": 115,
+      "target": 115,
+      "weight": 17,
+      "self_loop": true
+    },
+    {
+      "source": 167,
+      "target": 325,
+      "weight": 17,
+      "self_loop": false
+    },
+    {
+      "source": 183,
+      "target": 183,
+      "weight": 17,
+      "self_loop": true
+    },
+    {
+      "source": 14,
+      "target": 22,
+      "weight": 17,
+      "self_loop": false
+    },
+    {
+      "source": 261,
+      "target": 22,
+      "weight": 18,
+      "self_loop": false
+    },
+    {
+      "source": 262,
+      "target": 262,
+      "weight": 18,
+      "self_loop": true
+    },
+    {
+      "source": 198,
+      "target": 198,
+      "weight": 18,
+      "self_loop": true
+    },
+    {
+      "source": 189,
+      "target": 201,
+      "weight": 19,
+      "self_loop": false
+    },
+    {
+      "source": 119,
+      "target": 285,
+      "weight": 19,
+      "self_loop": false
+    },
+    {
+      "source": 26,
+      "target": 273,
+      "weight": 21,
+      "self_loop": false
+    },
+    {
+      "source": 295,
+      "target": 220,
+      "weight": 21,
+      "self_loop": false
+    },
+    {
+      "source": 138,
+      "target": 290,
+      "weight": 22,
+      "self_loop": false
+    },
+    {
+      "source": 234,
+      "target": 290,
+      "weight": 22,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 145,
+      "weight": 22,
+      "self_loop": false
+    },
+    {
+      "source": 12,
+      "target": 221,
+      "weight": 23,
+      "self_loop": false
+    },
+    {
+      "source": 66,
+      "target": 32,
+      "weight": 23,
+      "self_loop": false
+    },
+    {
+      "source": 141,
+      "target": 155,
+      "weight": 24,
+      "self_loop": false
+    },
+    {
+      "source": 167,
+      "target": 167,
+      "weight": 24,
+      "self_loop": true
+    },
+    {
+      "source": 81,
+      "target": 86,
+      "weight": 24,
+      "self_loop": false
+    },
+    {
+      "source": 94,
+      "target": 94,
+      "weight": 25,
+      "self_loop": true
+    },
+    {
+      "source": 32,
+      "target": 32,
+      "weight": 26,
+      "self_loop": true
+    },
+    {
+      "source": 196,
+      "target": 192,
+      "weight": 26,
+      "self_loop": false
+    },
+    {
+      "source": 6,
+      "target": 6,
+      "weight": 26,
+      "self_loop": true
+    },
+    {
+      "source": 7,
+      "target": 290,
+      "weight": 28,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 290,
+      "weight": 29,
+      "self_loop": false
+    },
+    {
+      "source": 99,
+      "target": 192,
+      "weight": 29,
+      "self_loop": false
+    },
+    {
+      "source": 216,
+      "target": 290,
+      "weight": 30,
+      "self_loop": false
+    },
+    {
+      "source": 80,
+      "target": 80,
+      "weight": 30,
+      "self_loop": true
+    },
+    {
+      "source": 211,
+      "target": 22,
+      "weight": 30,
+      "self_loop": false
+    },
+    {
+      "source": 103,
+      "target": 103,
+      "weight": 30,
+      "self_loop": true
+    },
+    {
+      "source": 287,
+      "target": 103,
+      "weight": 30,
+      "self_loop": false
+    },
+    {
+      "source": 52,
+      "target": 304,
+      "weight": 30,
+      "self_loop": false
+    },
+    {
+      "source": 103,
+      "target": 22,
+      "weight": 31,
+      "self_loop": false
+    },
+    {
+      "source": 21,
+      "target": 259,
+      "weight": 33,
+      "self_loop": false
+    },
+    {
+      "source": 119,
+      "target": 119,
+      "weight": 35,
+      "self_loop": true
+    },
+    {
+      "source": 119,
+      "target": 32,
+      "weight": 38,
+      "self_loop": false
+    },
+    {
+      "source": 321,
+      "target": 161,
+      "weight": 39,
+      "self_loop": false
+    },
+    {
+      "source": 324,
+      "target": 231,
+      "weight": 40,
+      "self_loop": false
+    },
+    {
+      "source": 146,
+      "target": 146,
+      "weight": 45,
+      "self_loop": true
+    },
+    {
+      "source": 322,
+      "target": 145,
+      "weight": 45,
+      "self_loop": false
+    },
+    {
+      "source": 189,
+      "target": 217,
+      "weight": 46,
+      "self_loop": false
+    },
+    {
+      "source": 253,
+      "target": 290,
+      "weight": 48,
+      "self_loop": false
+    },
+    {
+      "source": 128,
+      "target": 128,
+      "weight": 49,
+      "self_loop": true
+    },
+    {
+      "source": 9,
+      "target": 9,
+      "weight": 49,
+      "self_loop": true
+    },
+    {
+      "source": 102,
+      "target": 102,
+      "weight": 50,
+      "self_loop": true
+    },
+    {
+      "source": 261,
+      "target": 145,
+      "weight": 52,
+      "self_loop": false
+    },
+    {
+      "source": 115,
+      "target": 161,
+      "weight": 52,
+      "self_loop": false
+    },
+    {
+      "source": 50,
+      "target": 50,
+      "weight": 52,
+      "self_loop": true
+    },
+    {
+      "source": 117,
+      "target": 117,
+      "weight": 54,
+      "self_loop": true
+    },
+    {
+      "source": 321,
+      "target": 321,
+      "weight": 58,
+      "self_loop": true
+    },
+    {
+      "source": 42,
+      "target": 42,
+      "weight": 60,
+      "self_loop": true
+    },
+    {
+      "source": 308,
+      "target": 308,
+      "weight": 61,
+      "self_loop": true
+    },
+    {
+      "source": 301,
+      "target": 290,
+      "weight": 62,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 74,
+      "weight": 65,
+      "self_loop": false
+    },
+    {
+      "source": 285,
+      "target": 285,
+      "weight": 66,
+      "self_loop": true
+    },
+    {
+      "source": 299,
+      "target": 290,
+      "weight": 66,
+      "self_loop": false
+    },
+    {
+      "source": 293,
+      "target": 293,
+      "weight": 69,
+      "self_loop": true
+    },
+    {
+      "source": 314,
+      "target": 246,
+      "weight": 71,
+      "self_loop": false
+    },
+    {
+      "source": 190,
+      "target": 290,
+      "weight": 73,
+      "self_loop": false
+    },
+    {
+      "source": 6,
+      "target": 290,
+      "weight": 73,
+      "self_loop": false
+    },
+    {
+      "source": 79,
+      "target": 290,
+      "weight": 75,
+      "self_loop": false
+    },
+    {
+      "source": 188,
+      "target": 32,
+      "weight": 79,
+      "self_loop": false
+    },
+    {
+      "source": 318,
+      "target": 290,
+      "weight": 87,
+      "self_loop": false
+    },
+    {
+      "source": 103,
+      "target": 145,
+      "weight": 88,
+      "self_loop": false
+    },
+    {
+      "source": 189,
+      "target": 290,
+      "weight": 100,
+      "self_loop": false
+    },
+    {
+      "source": 218,
+      "target": 88,
+      "weight": 100,
+      "self_loop": false
+    },
+    {
+      "source": 188,
+      "target": 145,
+      "weight": 107,
+      "self_loop": false
+    },
+    {
+      "source": 280,
+      "target": 145,
+      "weight": 110,
+      "self_loop": false
+    },
+    {
+      "source": 39,
+      "target": 39,
+      "weight": 121,
+      "self_loop": true
+    },
+    {
+      "source": 285,
+      "target": 32,
+      "weight": 124,
+      "self_loop": false
+    },
+    {
+      "source": 284,
+      "target": 290,
+      "weight": 135,
+      "self_loop": false
+    },
+    {
+      "source": 128,
+      "target": 145,
+      "weight": 153,
+      "self_loop": false
+    },
+    {
+      "source": 156,
+      "target": 145,
+      "weight": 157,
+      "self_loop": false
+    },
+    {
+      "source": 269,
+      "target": 145,
+      "weight": 160,
+      "self_loop": false
+    },
+    {
+      "source": 256,
+      "target": 256,
+      "weight": 161,
+      "self_loop": true
+    },
+    {
+      "source": 256,
+      "target": 145,
+      "weight": 173,
+      "self_loop": false
+    },
+    {
+      "source": 141,
+      "target": 290,
+      "weight": 183,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 32,
+      "weight": 189,
+      "self_loop": false
+    },
+    {
+      "source": 226,
+      "target": 290,
+      "weight": 217,
+      "self_loop": false
+    },
+    {
+      "source": 166,
+      "target": 145,
+      "weight": 238,
+      "self_loop": false
+    },
+    {
+      "source": 102,
+      "target": 161,
+      "weight": 256,
+      "self_loop": false
+    },
+    {
+      "source": 236,
+      "target": 236,
+      "weight": 258,
+      "self_loop": true
+    },
+    {
+      "source": 156,
+      "target": 290,
+      "weight": 299,
+      "self_loop": false
+    },
+    {
+      "source": 280,
+      "target": 22,
+      "weight": 436,
+      "self_loop": false
+    },
+    {
+      "source": 261,
+      "target": 290,
+      "weight": 560,
+      "self_loop": false
+    },
+    {
+      "source": 117,
+      "target": 319,
+      "weight": 853,
+      "self_loop": false
+    },
+    {
+      "source": 163,
+      "target": 120,
+      "weight": 948,
+      "self_loop": false
+    }
+  ]
+}
